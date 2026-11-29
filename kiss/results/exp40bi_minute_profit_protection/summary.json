@@ -1,0 +1,89 @@
+{
+  "experiment": "EXP40BI",
+  "source_sha256": "3eb53dcb4378680bbaa6ac01643520105e7c373c4b202d93f1e2a37c80c62c3b",
+  "results": {
+    "ALL": {
+      "BI0": {
+        "cases": 11,
+        "positive": 3,
+        "negative": 8,
+        "flat": 0,
+        "net_sum_pct": -0.904704,
+        "window_marks": 7
+      },
+      "BI1": {
+        "cases": 11,
+        "positive": 4,
+        "negative": 7,
+        "flat": 0,
+        "net_sum_pct": -0.351077,
+        "window_marks": 3
+      },
+      "BI2": {
+        "cases": 11,
+        "positive": 3,
+        "negative": 4,
+        "flat": 4,
+        "net_sum_pct": -0.179336,
+        "window_marks": 4
+      }
+    },
+    "SEP_OCT": {
+      "BI0": {
+        "cases": 8,
+        "positive": 2,
+        "negative": 6,
+        "flat": 0,
+        "net_sum_pct": -1.493414,
+        "window_marks": 7
+      },
+      "BI1": {
+        "cases": 8,
+        "positive": 3,
+        "negative": 5,
+        "flat": 0,
+        "net_sum_pct": -1.058046,
+        "window_marks": 3
+      },
+      "BI2": {
+        "cases": 8,
+        "positive": 2,
+        "negative": 3,
+        "flat": 3,
+        "net_sum_pct": -0.916078,
+        "window_marks": 4
+      }
+    },
+    "NOV": {
+      "BI0": {
+        "cases": 3,
+        "positive": 1,
+        "negative": 2,
+        "flat": 0,
+        "net_sum_pct": 0.58871,
+        "window_marks": 0
+      },
+      "BI1": {
+        "cases": 3,
+        "positive": 1,
+        "negative": 2,
+        "flat": 0,
+        "net_sum_pct": 0.706969,
+        "window_marks": 0
+      },
+      "BI2": {
+        "cases": 3,
+        "positive": 1,
+        "negative": 1,
+        "flat": 1,
+        "net_sum_pct": 0.736743,
+        "window_marks": 0
+      }
+    }
+  },
+  "notes": [
+    "Five-minute diagnostic only; not AW parity. Trail updated on completed 1m bars in all variants. No RSI/ST or later exits simulated.",
+    "Window close is a mark, not guaranteed execution. Fee recovery stop targets zero net before slippage, gaps may cause losses. No intrabar ratchet.",
+    "Historical discovery only; no orders or production changes."
+  ]
+}

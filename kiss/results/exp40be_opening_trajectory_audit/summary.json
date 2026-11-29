@@ -1,0 +1,82 @@
+{
+  "experiment": "EXP40BE",
+  "source_sha256": "3eb53dcb4378680bbaa6ac01643520105e7c373c4b202d93f1e2a37c80c62c3b",
+  "fee_proxy_pct": 0.2,
+  "results": {
+    "ALL": {
+      "original_candidates": {
+        "sessions": 11,
+        "structural_confirmation": 7,
+        "terminal_covers_fee": 5,
+        "excursion_covers_fee": 9,
+        "median_terminal_short_pct": 0.05461
+      },
+      "other_sessions": {
+        "sessions": 38,
+        "structural_confirmation": 8,
+        "terminal_covers_fee": 7,
+        "excursion_covers_fee": 27,
+        "median_terminal_short_pct": -0.009015
+      },
+      "unknown_prior_close": {
+        "sessions": 2,
+        "structural_confirmation": 0,
+        "terminal_covers_fee": 0,
+        "excursion_covers_fee": 1,
+        "median_terminal_short_pct": -1.00783
+      }
+    },
+    "SEP_OCT": {
+      "original_candidates": {
+        "sessions": 8,
+        "structural_confirmation": 4,
+        "terminal_covers_fee": 2,
+        "excursion_covers_fee": 6,
+        "median_terminal_short_pct": 0.032179
+      },
+      "other_sessions": {
+        "sessions": 34,
+        "structural_confirmation": 6,
+        "terminal_covers_fee": 5,
+        "excursion_covers_fee": 23,
+        "median_terminal_short_pct": -0.019411
+      },
+      "unknown_prior_close": {
+        "sessions": 1,
+        "structural_confirmation": 0,
+        "terminal_covers_fee": 0,
+        "excursion_covers_fee": 0,
+        "median_terminal_short_pct": -0.333983
+      }
+    },
+    "NOV": {
+      "original_candidates": {
+        "sessions": 3,
+        "structural_confirmation": 3,
+        "terminal_covers_fee": 3,
+        "excursion_covers_fee": 3,
+        "median_terminal_short_pct": 1.057704
+      },
+      "other_sessions": {
+        "sessions": 4,
+        "structural_confirmation": 2,
+        "terminal_covers_fee": 2,
+        "excursion_covers_fee": 4,
+        "median_terminal_short_pct": 0.234918
+      },
+      "unknown_prior_close": {
+        "sessions": 1,
+        "structural_confirmation": 0,
+        "terminal_covers_fee": 0,
+        "excursion_covers_fee": 1,
+        "median_terminal_short_pct": -1.681678
+      }
+    }
+  },
+  "notes": [
+    "Historical discovery only. No thresholds fitted.",
+    "All future_ fields are retrospective, never entry features.",
+    "Fee coverage is an excursion or terminal-close proxy, not executed P&L; no stop or fill simulation.",
+    "Other sessions are not proven missed trades."
+  ]
+}

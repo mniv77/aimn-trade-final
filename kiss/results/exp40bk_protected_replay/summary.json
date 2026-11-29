@@ -1,0 +1,86 @@
+{
+  "experiment": "EXP40BK",
+  "source_sha256": "017c56d84b0901afec0705e4939f59f338dcd09c65630f61e76d293ce27d5666",
+  "missing_minutes": [
+    "2026-09-11 12:57:00",
+    "2026-10-09 13:10:00"
+  ],
+  "full_session_parity": false,
+  "all_positions_complete": true,
+  "results": {
+    "ALL": {
+      "BK0": {
+        "trades": 11,
+        "winners": 4,
+        "losers": 7,
+        "flat": 0,
+        "net_sum_pct": -1.54369
+      },
+      "BK1": {
+        "trades": 11,
+        "winners": 3,
+        "losers": 8,
+        "flat": 0,
+        "net_sum_pct": -0.946772
+      },
+      "BK2": {
+        "trades": 11,
+        "winners": 2,
+        "losers": 4,
+        "flat": 5,
+        "net_sum_pct": -0.581502
+      }
+    },
+    "SEP_OCT": {
+      "BK0": {
+        "trades": 8,
+        "winners": 3,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": -1.494538
+      },
+      "BK1": {
+        "trades": 8,
+        "winners": 2,
+        "losers": 6,
+        "flat": 0,
+        "net_sum_pct": -1.545564
+      },
+      "BK2": {
+        "trades": 8,
+        "winners": 1,
+        "losers": 3,
+        "flat": 4,
+        "net_sum_pct": -1.3283
+      }
+    },
+    "NOV": {
+      "BK0": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.049152
+      },
+      "BK1": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": 0.598792
+      },
+      "BK2": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 1,
+        "flat": 1,
+        "net_sum_pct": 0.746798
+      }
+    }
+  },
+  "notes": [
+    "BK0 exact AW parity on matched cohort. BK1 and BK2 use completed one-minute trailing updates; 5m trend exits unchanged.",
+    "No current-minute low ratchet. Fee recovery uses inverse-price denominator and activates only after a completed profitable minute. Gap fills may lose money.",
+    "Missing data while held aborts the replay. Historical discovery only; no orders or production changes."
+  ]
+}

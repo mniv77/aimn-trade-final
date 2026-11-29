@@ -1,0 +1,101 @@
+{
+  "experiment": "EXP40BN",
+  "source_sha256": "017c56d84b0901afec0705e4939f59f338dcd09c65630f61e76d293ce27d5666",
+  "missing_minutes": [
+    "2026-09-11 12:57:00",
+    "2026-10-09 13:10:00"
+  ],
+  "all_positions_complete": true,
+  "results": {
+    "ALL": {
+      "BN0": {
+        "trades": 11,
+        "winners": 2,
+        "losers": 4,
+        "flat": 5,
+        "net_sum_pct": -0.581502
+      },
+      "BN1": {
+        "trades": 15,
+        "winners": 3,
+        "losers": 5,
+        "flat": 7,
+        "net_sum_pct": -0.441373
+      },
+      "BN2": {
+        "trades": 15,
+        "winners": 2,
+        "losers": 5,
+        "flat": 8,
+        "net_sum_pct": -1.022019
+      }
+    },
+    "SEP_OCT": {
+      "BN0": {
+        "trades": 8,
+        "winners": 1,
+        "losers": 3,
+        "flat": 4,
+        "net_sum_pct": -1.3283
+      },
+      "BN1": {
+        "trades": 11,
+        "winners": 1,
+        "losers": 4,
+        "flat": 6,
+        "net_sum_pct": -1.33156
+      },
+      "BN2": {
+        "trades": 11,
+        "winners": 1,
+        "losers": 4,
+        "flat": 6,
+        "net_sum_pct": -1.768817
+      }
+    },
+    "NOV": {
+      "BN0": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 1,
+        "flat": 1,
+        "net_sum_pct": 0.746798
+      },
+      "BN1": {
+        "trades": 4,
+        "winners": 2,
+        "losers": 1,
+        "flat": 1,
+        "net_sum_pct": 0.890187
+      },
+      "BN2": {
+        "trades": 4,
+        "winners": 1,
+        "losers": 1,
+        "flat": 2,
+        "net_sum_pct": 0.746798
+      }
+    }
+  },
+  "reentry_only": {
+    "BN1": {
+      "trades": 4,
+      "winners": 1,
+      "losers": 1,
+      "flat": 2,
+      "net_sum_pct": 0.140129
+    },
+    "BN2": {
+      "trades": 4,
+      "winners": 0,
+      "losers": 1,
+      "flat": 3,
+      "net_sum_pct": -0.440517
+    }
+  },
+  "notes": [
+    "Historical discovery only. Two consecutive rising highs and closes after exit candle; first or second consecutive lower high, low and close; failed sequence resets unless rising structure continues. Only first signal before 10:30 NY; one reentry maximum.",
+    "Next-minute open, full BK2 stop logic, inverse return and independent fee. Partial first 5m bar excluded from best-close and structural warnings; completed market-state, V and RSI exits still evaluated.",
+    "No fabricated minutes; missing data during recognition or while held aborts. No production changes or orders."
+  ]
+}

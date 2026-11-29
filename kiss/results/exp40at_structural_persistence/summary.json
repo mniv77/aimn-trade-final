@@ -1,0 +1,477 @@
+{
+  "research_only": true,
+  "discovery_only": true,
+  "notes": [
+    "AT0 exact frozen AM3 parity. AT1/2 extend AJ1 to 2/3 bars. AT3 permits a nonconfirming bar only if both high and low decline; confirmation remains lower high and lower close.",
+    "Original peak and major context invalidation take priority; earliest pending warning owns window. W12 origin fixed before original peak.",
+    "All periods previously inspected; no independent validation or production changes. Net trade sums, not portfolio returns."
+  ],
+  "periods": {
+    "JUN_AUG": {
+      "AT0": {
+        "trades": 11,
+        "winners": 6,
+        "losers": 5,
+        "net_sum_pct": 0.18122,
+        "gross_sum_pct": 2.38122,
+        "exits": {
+          "TRAILING_REVERSE": 4,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2,
+          "V_PROFIT": 4,
+          "SESSION_FLATTEN": 1
+        },
+        "average_net_pct": 0.016475,
+        "extra_cost_net_pct": {
+          "0.02": -0.03878,
+          "0.05": -0.36878,
+          "0.10": -0.91878
+        },
+        "authorizations": 38,
+        "gate_pass": 13,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 14,
+          "EXPIRED": 37,
+          "AUTHORIZED": 38,
+          "SESSION_OR_CUTOFF": 14,
+          "MAJOR_CONTEXT_LOST": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 11,
+          "BLOCKED_POSITION": 2
+        }
+      },
+      "AT1": {
+        "trades": 14,
+        "winners": 7,
+        "losers": 7,
+        "net_sum_pct": -0.989178,
+        "gross_sum_pct": 1.810822,
+        "exits": {
+          "TRAILING_REVERSE": 6,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2,
+          "V_PROFIT": 5,
+          "SESSION_FLATTEN": 1
+        },
+        "average_net_pct": -0.070656,
+        "extra_cost_net_pct": {
+          "0.02": -1.269178,
+          "0.05": -1.689178,
+          "0.10": -2.389178
+        },
+        "authorizations": 51,
+        "gate_pass": 16,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 21,
+          "EXPIRED": 17,
+          "AUTHORIZED": 51,
+          "SESSION_OR_CUTOFF": 14,
+          "MAJOR_CONTEXT_LOST": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 14,
+          "BLOCKED_POSITION": 2
+        }
+      },
+      "AT2": {
+        "trades": 15,
+        "winners": 7,
+        "losers": 8,
+        "net_sum_pct": -1.638058,
+        "gross_sum_pct": 1.361942,
+        "exits": {
+          "TRAILING_REVERSE": 7,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2,
+          "V_PROFIT": 5,
+          "SESSION_FLATTEN": 1
+        },
+        "average_net_pct": -0.109204,
+        "extra_cost_net_pct": {
+          "0.02": -1.938058,
+          "0.05": -2.388058,
+          "0.10": -3.138058
+        },
+        "authorizations": 59,
+        "gate_pass": 17,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 24,
+          "AUTHORIZED": 59,
+          "EXPIRED": 6,
+          "SESSION_OR_CUTOFF": 14,
+          "MAJOR_CONTEXT_LOST": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 15,
+          "BLOCKED_POSITION": 2
+        }
+      },
+      "AT3": {
+        "trades": 12,
+        "winners": 6,
+        "losers": 6,
+        "net_sum_pct": -0.3411,
+        "gross_sum_pct": 2.0589,
+        "exits": {
+          "TRAILING_REVERSE": 5,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2,
+          "V_PROFIT": 4,
+          "SESSION_FLATTEN": 1
+        },
+        "average_net_pct": -0.028425,
+        "extra_cost_net_pct": {
+          "0.02": -0.5811,
+          "0.05": -0.9411,
+          "0.10": -1.5411
+        },
+        "authorizations": 43,
+        "gate_pass": 14,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 15,
+          "STRUCTURE_LOST": 31,
+          "AUTHORIZED": 43,
+          "SESSION_OR_CUTOFF": 14,
+          "MAJOR_CONTEXT_LOST": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 12,
+          "BLOCKED_POSITION": 2
+        }
+      }
+    },
+    "SEP_OCT": {
+      "AT0": {
+        "trades": 5,
+        "winners": 4,
+        "losers": 1,
+        "net_sum_pct": 0.322873,
+        "gross_sum_pct": 1.322873,
+        "exits": {
+          "V_PROFIT": 4,
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.064575,
+        "extra_cost_net_pct": {
+          "0.02": 0.222873,
+          "0.05": 0.072873,
+          "0.10": -0.177127
+        },
+        "authorizations": 20,
+        "gate_pass": 5,
+        "warning_statuses": {
+          "AUTHORIZED": 20,
+          "SESSION_OR_CUTOFF": 10,
+          "EXPIRED": 21,
+          "PEAK_INVALIDATED": 6
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 5
+        }
+      },
+      "AT1": {
+        "trades": 8,
+        "winners": 6,
+        "losers": 2,
+        "net_sum_pct": 0.175888,
+        "gross_sum_pct": 1.775888,
+        "exits": {
+          "V_PROFIT": 5,
+          "TRAILING_REVERSE": 1,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2
+        },
+        "average_net_pct": 0.021986,
+        "extra_cost_net_pct": {
+          "0.02": 0.015888,
+          "0.05": -0.224112,
+          "0.10": -0.624112
+        },
+        "authorizations": 25,
+        "gate_pass": 8,
+        "warning_statuses": {
+          "AUTHORIZED": 25,
+          "SESSION_OR_CUTOFF": 10,
+          "EXPIRED": 13,
+          "PEAK_INVALIDATED": 9
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 8
+        }
+      },
+      "AT2": {
+        "trades": 8,
+        "winners": 6,
+        "losers": 2,
+        "net_sum_pct": 0.175888,
+        "gross_sum_pct": 1.775888,
+        "exits": {
+          "V_PROFIT": 5,
+          "TRAILING_REVERSE": 1,
+          "SUPPLEMENTAL_HIGHER_HIGH": 2
+        },
+        "average_net_pct": 0.021986,
+        "extra_cost_net_pct": {
+          "0.02": 0.015888,
+          "0.05": -0.224112,
+          "0.10": -0.624112
+        },
+        "authorizations": 31,
+        "gate_pass": 10,
+        "warning_statuses": {
+          "AUTHORIZED": 31,
+          "SESSION_OR_CUTOFF": 11,
+          "EXPIRED": 3,
+          "PEAK_INVALIDATED": 12
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 8,
+          "BLOCKED_POSITION": 2
+        }
+      },
+      "AT3": {
+        "trades": 6,
+        "winners": 5,
+        "losers": 1,
+        "net_sum_pct": 0.628228,
+        "gross_sum_pct": 1.828228,
+        "exits": {
+          "V_PROFIT": 5,
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.104705,
+        "extra_cost_net_pct": {
+          "0.02": 0.508228,
+          "0.05": 0.328228,
+          "0.10": 0.028228
+        },
+        "authorizations": 23,
+        "gate_pass": 6,
+        "warning_statuses": {
+          "AUTHORIZED": 23,
+          "SESSION_OR_CUTOFF": 10,
+          "STRUCTURE_LOST": 18,
+          "PEAK_INVALIDATED": 6
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 6
+        }
+      }
+    },
+    "NOV": {
+      "AT0": {
+        "trades": 1,
+        "winners": 1,
+        "losers": 0,
+        "net_sum_pct": 0.442076,
+        "gross_sum_pct": 0.642076,
+        "exits": {
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.442076,
+        "extra_cost_net_pct": {
+          "0.02": 0.422076,
+          "0.05": 0.392076,
+          "0.10": 0.342076
+        },
+        "authorizations": 7,
+        "gate_pass": 1,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 2,
+          "AUTHORIZED": 7,
+          "EXPIRED": 3,
+          "SESSION_OR_CUTOFF": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 1
+        }
+      },
+      "AT1": {
+        "trades": 1,
+        "winners": 1,
+        "losers": 0,
+        "net_sum_pct": 0.442076,
+        "gross_sum_pct": 0.642076,
+        "exits": {
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.442076,
+        "extra_cost_net_pct": {
+          "0.02": 0.422076,
+          "0.05": 0.392076,
+          "0.10": 0.342076
+        },
+        "authorizations": 7,
+        "gate_pass": 1,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 3,
+          "AUTHORIZED": 7,
+          "EXPIRED": 2,
+          "SESSION_OR_CUTOFF": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 1
+        }
+      },
+      "AT2": {
+        "trades": 1,
+        "winners": 1,
+        "losers": 0,
+        "net_sum_pct": 0.442076,
+        "gross_sum_pct": 0.642076,
+        "exits": {
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.442076,
+        "extra_cost_net_pct": {
+          "0.02": 0.422076,
+          "0.05": 0.392076,
+          "0.10": 0.342076
+        },
+        "authorizations": 7,
+        "gate_pass": 1,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 4,
+          "AUTHORIZED": 7,
+          "EXPIRED": 1,
+          "SESSION_OR_CUTOFF": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 1
+        }
+      },
+      "AT3": {
+        "trades": 1,
+        "winners": 1,
+        "losers": 0,
+        "net_sum_pct": 0.442076,
+        "gross_sum_pct": 0.642076,
+        "exits": {
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        },
+        "average_net_pct": 0.442076,
+        "extra_cost_net_pct": {
+          "0.02": 0.422076,
+          "0.05": 0.392076,
+          "0.10": 0.342076
+        },
+        "authorizations": 7,
+        "gate_pass": 1,
+        "warning_statuses": {
+          "PEAK_INVALIDATED": 3,
+          "AUTHORIZED": 7,
+          "STRUCTURE_LOST": 2,
+          "SESSION_OR_CUTOFF": 1
+        },
+        "candidate_statuses": {
+          "SCHEDULED": 1
+        }
+      }
+    }
+  },
+  "combined": {
+    "AT0": {
+      "trades": 17,
+      "winners": 11,
+      "losers": 6,
+      "net_sum_pct": 0.946169,
+      "gross_sum_pct": 4.346169,
+      "exits": {
+        "TRAILING_REVERSE": 4,
+        "SUPPLEMENTAL_HIGHER_HIGH": 4,
+        "V_PROFIT": 8,
+        "SESSION_FLATTEN": 1
+      },
+      "average_net_pct": 0.055657,
+      "extra_cost_net_pct": {
+        "0.02": 0.606169,
+        "0.05": 0.096169,
+        "0.10": -0.753831
+      },
+      "original_expired_count": 61,
+      "original_expired_statuses": {
+        "EXPIRED": 61
+      },
+      "original_expired_gate_pass": 0,
+      "original_expired_trades": 0
+    },
+    "AT1": {
+      "trades": 23,
+      "winners": 14,
+      "losers": 9,
+      "net_sum_pct": -0.371214,
+      "gross_sum_pct": 4.228786,
+      "exits": {
+        "TRAILING_REVERSE": 7,
+        "SUPPLEMENTAL_HIGHER_HIGH": 5,
+        "V_PROFIT": 10,
+        "SESSION_FLATTEN": 1
+      },
+      "average_net_pct": -0.01614,
+      "extra_cost_net_pct": {
+        "0.02": -0.831214,
+        "0.05": -1.521214,
+        "0.10": -2.671214
+      },
+      "original_expired_count": 61,
+      "original_expired_statuses": {
+        "EXPIRED": 32,
+        "PEAK_INVALIDATED": 11,
+        "AUTHORIZED": 18
+      },
+      "original_expired_gate_pass": 6,
+      "original_expired_trades": 6
+    },
+    "AT2": {
+      "trades": 24,
+      "winners": 14,
+      "losers": 10,
+      "net_sum_pct": -1.020094,
+      "gross_sum_pct": 3.779906,
+      "exits": {
+        "TRAILING_REVERSE": 8,
+        "SUPPLEMENTAL_HIGHER_HIGH": 5,
+        "V_PROFIT": 10,
+        "SESSION_FLATTEN": 1
+      },
+      "average_net_pct": -0.042504,
+      "extra_cost_net_pct": {
+        "0.02": -1.500094,
+        "0.05": -2.220094,
+        "0.10": -3.420094
+      },
+      "original_expired_count": 61,
+      "original_expired_statuses": {
+        "PEAK_INVALIDATED": 18,
+        "AUTHORIZED": 32,
+        "EXPIRED": 10,
+        "SESSION_OR_CUTOFF": 1
+      },
+      "original_expired_gate_pass": 9,
+      "original_expired_trades": 7
+    },
+    "AT3": {
+      "trades": 19,
+      "winners": 12,
+      "losers": 7,
+      "net_sum_pct": 0.729204,
+      "gross_sum_pct": 4.529204,
+      "exits": {
+        "TRAILING_REVERSE": 5,
+        "SUPPLEMENTAL_HIGHER_HIGH": 4,
+        "V_PROFIT": 9,
+        "SESSION_FLATTEN": 1
+      },
+      "average_net_pct": 0.038379,
+      "extra_cost_net_pct": {
+        "0.02": 0.349204,
+        "0.05": -0.220796,
+        "0.10": -1.170796
+      },
+      "original_expired_count": 61,
+      "original_expired_statuses": {
+        "STRUCTURE_LOST": 51,
+        "PEAK_INVALIDATED": 2,
+        "AUTHORIZED": 8
+      },
+      "original_expired_gate_pass": 2,
+      "original_expired_trades": 2
+    }
+  }
+}

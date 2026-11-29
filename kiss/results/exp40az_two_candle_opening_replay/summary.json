@@ -1,0 +1,155 @@
+{
+  "research_only": true,
+  "notes": [
+    "All periods historical discovery. No orders or production changes.",
+    "AZ0 exact AW trade parity; AZ1 requires lower high, low and close on second completed bar, entry at third open.",
+    "Matched AZ0 subset is retrospective diagnostic only, not an executable rule. No change to AA exits.",
+    "Entry-denominator returns for all comparisons; inverse-price returns also retained in trade files. Sums not portfolio returns."
+  ],
+  "periods": {
+    "JUN_AUG": {
+      "AZ0": {
+        "trades": 19,
+        "winners": 8,
+        "losers": 11,
+        "flat": 0,
+        "net_sum_pct": 1.315868
+      },
+      "AZ0_matched_diagnostic": {
+        "trades": 10,
+        "winners": 6,
+        "losers": 4,
+        "flat": 0,
+        "net_sum_pct": 5.104351
+      },
+      "AZ1": {
+        "trades": 10,
+        "winners": 5,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": 0.849069
+      },
+      "AZ0_excluded_diagnostic": {
+        "trades": 9,
+        "winners": 2,
+        "losers": 7,
+        "flat": 0,
+        "net_sum_pct": -3.788483
+      },
+      "paired_delta_pct": -4.255283,
+      "extra_cost_AZ1": {
+        "0.02": 0.649069,
+        "0.05": 0.349069,
+        "0.1": -0.150931
+      }
+    },
+    "SEP_OCT": {
+      "AZ0": {
+        "trades": 8,
+        "winners": 3,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": -1.509752
+      },
+      "AZ0_matched_diagnostic": {
+        "trades": 4,
+        "winners": 2,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.22577
+      },
+      "AZ1": {
+        "trades": 4,
+        "winners": 0,
+        "losers": 4,
+        "flat": 0,
+        "net_sum_pct": -1.096292
+      },
+      "AZ0_excluded_diagnostic": {
+        "trades": 4,
+        "winners": 1,
+        "losers": 3,
+        "flat": 0,
+        "net_sum_pct": -1.283982
+      },
+      "paired_delta_pct": -0.870522,
+      "extra_cost_AZ1": {
+        "0.02": -1.176292,
+        "0.05": -1.296292,
+        "0.1": -1.496292
+      }
+    },
+    "NOV": {
+      "AZ0": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.061497
+      },
+      "AZ0_matched_diagnostic": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.061497
+      },
+      "AZ1": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.30329
+      },
+      "AZ0_excluded_diagnostic": {
+        "trades": 0,
+        "winners": 0,
+        "losers": 0,
+        "flat": 0,
+        "net_sum_pct": 0
+      },
+      "paired_delta_pct": -0.241793,
+      "extra_cost_AZ1": {
+        "0.02": -0.36329,
+        "0.05": -0.45329,
+        "0.1": -0.60329
+      }
+    }
+  },
+  "combined": {
+    "AZ0": {
+      "trades": 30,
+      "winners": 12,
+      "losers": 18,
+      "flat": 0,
+      "net_sum_pct": -0.25538
+    },
+    "AZ0_matched_diagnostic": {
+      "trades": 17,
+      "winners": 9,
+      "losers": 8,
+      "flat": 0,
+      "net_sum_pct": 4.817085
+    },
+    "AZ1": {
+      "trades": 17,
+      "winners": 6,
+      "losers": 11,
+      "flat": 0,
+      "net_sum_pct": -0.550512
+    },
+    "AZ0_excluded_diagnostic": {
+      "trades": 13,
+      "winners": 3,
+      "losers": 10,
+      "flat": 0,
+      "net_sum_pct": -5.072465
+    },
+    "paired_delta_pct": -5.367598,
+    "extra_cost_AZ1": {
+      "0.02": -0.890512,
+      "0.05": -1.400512,
+      "0.1": -2.250512
+    }
+  }
+}

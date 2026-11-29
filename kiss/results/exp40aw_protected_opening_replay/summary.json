@@ -1,0 +1,121 @@
+{
+  "research_only": true,
+  "notes": [
+    "Historical discovery only. No orders or strategy changes.",
+    "First session per source excluded, exactly as AV. Same opening signals, next-open fills.",
+    "AV fixed exit uses entry-denominator return; AA uses inverse-price return. Both reported for comparison.",
+    "AA may exit later than 30 minutes. Existing protective parameters unchanged. Intrabar execution assumptions retained."
+  ],
+  "periods": {
+    "JUN_AUG": {
+      "AV": {
+        "trades": 19,
+        "winners": 13,
+        "losers": 6,
+        "flat": 0,
+        "net_sum_pct": 5.794335
+      },
+      "AW": {
+        "trades": 19,
+        "winners": 8,
+        "losers": 11,
+        "flat": 0,
+        "net_sum_pct": 1.438667
+      },
+      "AW_entry_denominator": {
+        "trades": 19,
+        "winners": 8,
+        "losers": 11,
+        "flat": 0,
+        "net_sum_pct": 1.315868
+      },
+      "events": {
+        "signals": 19,
+        "supplemental_warning": 1
+      }
+    },
+    "SEP_OCT": {
+      "AV": {
+        "trades": 8,
+        "winners": 4,
+        "losers": 4,
+        "flat": 0,
+        "net_sum_pct": -1.825115
+      },
+      "AW": {
+        "trades": 8,
+        "winners": 3,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": -1.494538
+      },
+      "AW_entry_denominator": {
+        "trades": 8,
+        "winners": 3,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": -1.509752
+      },
+      "events": {
+        "signals": 8,
+        "structural_warning": 1
+      }
+    },
+    "NOV": {
+      "AV": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -4.025794
+      },
+      "AW": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.049152
+      },
+      "AW_entry_denominator": {
+        "trades": 3,
+        "winners": 1,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": -0.061497
+      },
+      "events": {
+        "signals": 3
+      }
+    }
+  },
+  "combined": {
+    "AV": {
+      "trades": 30,
+      "winners": 18,
+      "losers": 12,
+      "flat": 0,
+      "net_sum_pct": -0.056574
+    },
+    "AV_inverse": {
+      "trades": 30,
+      "winners": 18,
+      "losers": 12,
+      "flat": 0,
+      "net_sum_pct": 0.580551
+    },
+    "AW": {
+      "trades": 30,
+      "winners": 12,
+      "losers": 18,
+      "flat": 0,
+      "net_sum_pct": -0.105023
+    },
+    "AW_entry_denominator": {
+      "trades": 30,
+      "winners": 12,
+      "losers": 18,
+      "flat": 0,
+      "net_sum_pct": -0.25538
+    }
+  }
+}
