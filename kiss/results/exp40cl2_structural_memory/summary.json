@@ -1,0 +1,28 @@
+{
+  "experiment": "EXP40CL2",
+  "engine_sha256": "5264d0e8b216b2cfb278e6aa47018f5c646c521c0d17aa81d6dcc3aecc84530e",
+  "cl1_sha256": "893b6dc85eda8a7d498cc2b6dc3af5d567d0329c8c26158833a54ca2a2108f81",
+  "observations": 4680,
+  "memory_status": {
+    "SESSION_RESET": 60,
+    "INSUFFICIENT_HISTORY": 373,
+    "THREE_LEGS_AVAILABLE": 4205,
+    "FLAT_INTERRUPTION": 42
+  },
+  "local_patterns": {
+    "UP-DOWN-UP": 2103,
+    "DOWN-UP-DOWN": 2102
+  },
+  "verification": {
+    "historical_count_parity": "PASS",
+    "causal_prefix_checks": 17,
+    "leg_geometry_checks": 12615,
+    "structural_relationship_checks": 4205,
+    "synthetic_cases": 8
+  },
+  "observations_sha256": "1d04666abf8cd62a1d9393a50895617f570d5a8c4228ed9ed04262945a3b52c8",
+  "major_trajectory": "UNKNOWN",
+  "trading_signals": 0,
+  "research_only": true,
+  "predictive_validation": false
+}
