@@ -1,0 +1,12 @@
+{
+  "experiment": "EXP40CL1",
+  "source_sha256": "020dd41d6a023f236d5bd62e38b98dc2e141a3761280c69aec7ec1c58f0d8f50",
+  "observations": 4680,
+  "sessions": 60,
+  "unknown_trajectory": 4680,
+  "overnight_gaps": 59,
+  "timestamp_policy": "Source timestamp plus five minutes",
+  "session_policy": "Reset active observations; preserve audit history",
+  "research_only": true,
+  "trading_signals": 0
+}
