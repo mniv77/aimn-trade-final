@@ -1,6 +1,6 @@
 
 /*
- AIMn SHORT Entry / Exit Visual Research V4.4
+ AIMn SHORT Entry / Exit Visual Research V4.5
  Research only. NO REAL ORDERS.
  Compatible with existing V4 browser storage.
 */
@@ -45,7 +45,7 @@
   panel.id = 'trendNoiseResearch';
 
   panel.innerHTML = `
-    <h2>AIMn — SHORT Entry / Exit Research V4.4</h2>
+    <h2>AIMn — SHORT Entry / Exit Research V4.5</h2>
     <p>
       Blind visual research only.
       Decisions are saved before the selected candles appear.
@@ -119,7 +119,7 @@
       </label>
 
       <label>
-        Optional observation
+        <span id="v4NoteLabel">Optional observation</span>
         <input id="v4Note" type="text" size="44"
           placeholder="Visible evidence only">
       </label>
@@ -154,6 +154,7 @@
       <table>
         <thead>
           <tr>
+            <th>Candle #</th>
             <th>UTC cutoff</th>
             <th>Decision</th>
             <th>Reason</th>
@@ -303,7 +304,7 @@
     const tbody = $('v4History');
     tbody.replaceChildren();
 
-    records.forEach(r => {
+    function renderRecord(r, target, decisionLabel = r.decision) {
       const tr = document.createElement('tr');
       const outcome = r.outcome;
 
@@ -321,8 +322,9 @@
       }
 
       const values = [
+        String(r.visible_candles),
         r.cutoff_utc,
-        r.decision,
+        decisionLabel,
         r.reason || '—',
         evidence,
         outcome
@@ -445,8 +447,47 @@
       }
 
       tr.appendChild(audit);
-      tbody.appendChild(tr);
-    });
+      target.appendChild(tr);
+    }
+
+    const groups = [];
+    let shortOpen = false;
+    for (const record of records) {
+      const label = record.decision === 'WAIT' && shortOpen ? 'HOLD SHORT' : record.decision;
+      const prior = groups[groups.length - 1];
+      const last = prior?.items[prior.items.length - 1];
+      if (record.decision === 'WAIT' && prior?.label === label &&
+          last?.decision === 'WAIT' && last.outcome &&
+          last.visible_candles + last.outcome.revealed_candles === record.visible_candles &&
+          last.cutoff_utc.slice(0,10) === record.cutoff_utc.slice(0,10)) {
+        prior.items.push(record);
+      } else {
+        groups.push({label, items:[record]});
+      }
+      if (record.decision === 'ENTER_SHORT') shortOpen = true;
+      if (record.decision === 'EXIT_SHORT') shortOpen = false;
+    }
+    for (const group of groups) {
+      const items = group.items;
+      if (items.length === 1) { renderRecord(items[0], tbody, group.label); continue; }
+      const first = items[0], last = items[items.length - 1];
+      const tr = document.createElement('tr');
+      const excluded = items.filter(x => x.accidental_click?.excluded_from_scoring).length;
+      const notes = items.filter(x => x.human_evidence).length;
+      const values = [first.visible_candles + '–' + last.visible_candles,
+        first.cutoff_utc.slice(0,10) + ' ' + first.cutoff_utc.slice(11,16) + '–' + last.cutoff_utc.slice(11,16),
+        group.label + ' (' + items.length + ')', 'NO_ENTRY_YET',
+        notes + ' observations; ' + excluded + ' excluded',
+        items.reduce((n,x) => n + (x.outcome?.revealed_candles || 0),0) + ' candles'];
+      for (const value of values) { const td = document.createElement('td'); td.textContent = value; tr.appendChild(td); }
+      const audit = document.createElement('td');
+      const toggle = document.createElement('button'); toggle.type = 'button'; toggle.textContent = 'Expand'; audit.appendChild(toggle); tr.appendChild(audit); tbody.appendChild(tr);
+      const detail = document.createElement('tr'); detail.hidden = true;
+      const cell = document.createElement('td'); cell.colSpan = 7;
+      const table = document.createElement('table'); const body = document.createElement('tbody');
+      table.appendChild(body); cell.appendChild(table); detail.appendChild(cell); tbody.appendChild(detail);
+      toggle.onclick = () => { detail.hidden = !detail.hidden; toggle.textContent = detail.hidden ? 'Expand' : 'Collapse'; if (!detail.hidden && !body.children.length) items.forEach(x => renderRecord(x, body, group.label)); };
+    }
 
     const excluded = records.filter(
       r => r.accidental_click?.excluded_from_scoring
@@ -612,6 +653,7 @@
     }
 
     select.disabled = action === 'WAIT';
+    $('v4NoteLabel').textContent = action !== 'WAIT' && select.value === 'OTHER' ? 'Required explanation' : 'Optional observation';
 
     $('v4ReasonHint').textContent =
       action === 'WAIT'
@@ -917,6 +959,7 @@
   };
 
   $('v4Reason').onchange = () => {
+    $('v4NoteLabel').textContent = $('v4Reason').value === 'OTHER' ? 'Required explanation' : 'Optional observation';
     if (pending) {
       message(
         'Reason updated. Click CONFIRM to save ' + pending + '.'
