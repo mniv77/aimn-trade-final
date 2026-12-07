@@ -1,6 +1,6 @@
 
 /*
- AIMn SHORT Entry / Exit Visual Research V4.2
+ AIMn SHORT Entry / Exit Visual Research V4.4
  Research only. NO REAL ORDERS.
  Compatible with existing V4 browser storage.
 */
@@ -45,10 +45,10 @@
   panel.id = 'trendNoiseResearch';
 
   panel.innerHTML = `
-    <h2>AIMn — SHORT Entry / Exit Research V4.2</h2>
+    <h2>AIMn — SHORT Entry / Exit Research V4.4</h2>
     <p>
       Blind visual research only.
-      Decisions are saved before the next five candles appear.
+      Decisions are saved before the selected candles appear.
       No real trading orders.
     </p>
 
@@ -57,22 +57,26 @@
 
     <div class="row" style="gap:12px;flex-wrap:wrap">
       <button id="v4Wait" type="button">
-        WAIT · Next 5
+        WAIT · Next 1
       </button>
       <button id="v4Enter" type="button"
         style="background:#176b56">
-        ENTER_SHORT · Next 5
+        ENTER_SHORT · Next 1
       </button>
       <button id="v4Exit" type="button"
         style="background:#8b3651">
-        EXIT_SHORT · Next 5
+        EXIT_SHORT · Next 1
       </button>
       <button id="v4Reject" type="button"
         style="background:#91511d">
-        REJECT · Next 5
+        REJECT · Next 1
       </button>
     </div>
 
+    <div class="row" style="margin-top:12px">
+      <button id="v4Confirm" type="button" disabled>Confirm selected decision</button>
+      <button id="v4Cancel" type="button" disabled>Cancel selection</button>
+    </div>
     <div class="row"
       style="margin-top:12px;gap:12px;flex-wrap:wrap">
       <label>
@@ -154,7 +158,7 @@
             <th>Decision</th>
             <th>Reason</th>
             <th>Evidence / Trade result</th>
-            <th>Next 5 candles</th>
+            <th>Revealed candles</th>
             <th>Audit</th>
           </tr>
         </thead>
@@ -192,6 +196,7 @@
 
   const message = s => {
     $('v4Message').textContent = s;
+    $('v4Message').style.fontWeight = '700';
   };
 
   function position() {
@@ -512,6 +517,8 @@
     datasetId = id;
     sessionKey = keyFor(id);
     records = [];
+    pending = null;
+    selectReason('WAIT');
 
     if (!storage) {
       busy = true;
@@ -608,9 +615,41 @@
 
     $('v4ReasonHint').textContent =
       action === 'WAIT'
-        ? 'WAIT saves NO_ENTRY_YET automatically.'
+        ? 'Choose ENTER_SHORT, EXIT_SHORT or REJECT to unlock reasons. WAIT / HOLD saves NO_ENTRY_YET for compatibility.'
         : 'Review the reason, then confirm ' + action + '.';
   }
+
+  function selectedStep() {
+    const n = Number($('step').value);
+    return Number.isInteger(n) && n >= 1 && n <= 5
+      ? n : 1;
+  }
+
+  function updateStepLabels() {
+    const p = position();
+    const n = p
+      ? Math.min(selectedStep(), candles.length - p.count)
+      : selectedStep();
+
+    for (const [id, label] of [
+      ['v4Wait', activeEntry() ? 'HOLD SHORT' : 'WAIT'],
+      ['v4Enter', 'ENTER_SHORT'],
+      ['v4Exit', 'EXIT_SHORT'],
+      ['v4Reject', 'REJECT']
+    ]) {
+      $(id).textContent = label + ' · Next ' + n;
+    }
+  }
+
+  $('step').min = '1';
+  $('step').max = '5';
+  $('step').step = '1';
+  $('step').value = '1';
+
+  $('step').addEventListener('change', () => {
+    $('step').value = String(selectedStep());
+    refresh();
+  });
 
   function refresh() {
     if (restoring) return;
@@ -620,26 +659,33 @@
 
     $('simplePosition').textContent = p
       ? selectedSymbol + ' · ' + p.utc +
-        ' · Candle ' + p.count + ' / ' + candles.length
+        ' · Candle ' + p.count + ' / ' + candles.length + ' · Close 
       : 'Waiting for chart...';
 
     const blocked =
       busy || !p || p.count >= candles.length;
 
-    $('v4Wait').disabled = blocked;
-    $('v4Reject').disabled = blocked;
-    $('v4Enter').disabled = blocked || !!entry;
-    $('v4Exit').disabled = blocked || !entry;
+    $('step').disabled = blocked || !!pending;
+    updateStepLabels();
+    $('v4Wait').disabled = blocked || !!pending;
+    $('v4Confirm').disabled = blocked || !pending;
+    $('v4Cancel').disabled = blocked || !pending;
+    $('v4Confirm').textContent = pending ? 'CONFIRM ' + pending + ' · Next ' + selectedStep() : 'Confirm selected decision';
+    $('v4Reject').disabled = blocked || !!pending;
+    $('v4Enter').disabled = blocked || !!entry || !!pending;
+    $('v4Exit').disabled = blocked || !entry || !!pending;
 
+    $('v4TradeStatus').style.fontWeight = '700';
+    $('v4TradeStatus').style.fontSize = '1.2rem';
     $('v4TradeStatus').textContent = entry
       ? 'OPEN RESEARCH SHORT — candle ' +
         entry.visible_candles +
         ' at $' + Number(entry.cutoff_close).toFixed(2)
-      : 'Research position: none';
+      : 'Research position: FLAT';
 
     next.disabled = true;
 
-    for (const id of ['back', 'reset', 'step', 'initial']) {
+    for (const id of ['back', 'reset', 'initial']) {
       if ($(id)) $(id).disabled = true;
     }
 
@@ -771,7 +817,7 @@
       }
 
       const revealCount = Math.min(
-        5,
+        selectedStep(),
         candles.length - before.count
       );
 
@@ -815,7 +861,365 @@
 
       message(
         decision +
-        ' saved. Next five candles revealed.'
+        ' saved. ' + revealCount +
+        ' candle(s) revealed.'
+      );
+
+    } catch (e) {
+      message(
+        'Replay error: ' + e.message +
+        '. Export before refreshing.'
+      );
+    } finally {
+      busy = false;
+      refresh();
+    }
+  }
+
+  function confirmDecision(action) {
+    if (busy) return;
+    pending = action;
+    selectReason(action);
+
+    message(
+      action +
+      ' selected. Review the reason, then click CONFIRM to save and reveal.'
+    );
+    refresh();
+  }
+
+  $('v4Confirm').onclick = () => {
+    if (pending && !busy) recordAndReveal(pending);
+  };
+  $('v4Cancel').onclick = () => {
+    pending = null;
+    selectReason('WAIT');
+    refresh();
+    message('Selection cancelled. No candle revealed.');
+  };
+  $('v4Wait').onclick = () => {
+    if (pending || busy) return;
+    pending = null;
+    selectReason('WAIT');
+    recordAndReveal('WAIT');
+  };
+
+  $('v4Enter').onclick = () => {
+    confirmDecision('ENTER_SHORT');
+  };
+
+  $('v4Exit').onclick = () => {
+    confirmDecision('EXIT_SHORT');
+  };
+
+  $('v4Reject').onclick = () => {
+    confirmDecision('REJECT_SHORT_CANDIDATE');
+  };
+
+  $('v4Reason').onchange = () => {
+    if (pending) {
+      message(
+        'Reason updated. Click CONFIRM to save ' + pending + '.'
+      );
+    }
+  };
+
+  $('v4Export').onclick = () => {
+    if (!records.length) return;
+
+    const payload = {
+      schema: VERSION,
+      research_only: true,
+      ai_inference_performed: false,
+      dataset_id: datasetId,
+      exported_at_utc: new Date().toISOString(),
+      records
+    };
+
+    const blob = new Blob(
+      [JSON.stringify(payload, null, 2)],
+      { type: 'application/json' }
+    );
+
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+
+    a.href = url;
+    a.download =
+      'aimn_' + (selectedSymbol || 'symbol') +
+      '_enter_short_visual_v4.json';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+
+    message('Exported ' + records.length + ' judgments.');
+  };
+
+  $('v4Reset').onclick = () => {
+    if (!confirm(
+      'Start a NEW session? Export your research first.'
+    )) return;
+
+    if (records.length && !confirm(
+      'Confirm again: clear ' +
+      records.length + ' saved judgments?'
+    )) return;
+
+    if (storage && sessionKey) {
+      storage.removeItem(sessionKey);
+    }
+
+    records = [];
+    history();
+
+    // Never rewind revealed candles.
+    busy = true;
+    refresh();
+
+    message(
+      'Session cleared. Chart was NOT rewound.'
+    );
+  };
+
+  next.addEventListener('click', e => {
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    message('Use a research decision button.');
+  }, true);
+
+  if ($('direction')) {
+    $('direction').value = 'SHORT';
+    $('direction').disabled = true;
+  }
+
+  const observer = new MutationObserver(() => {
+    if (!next.disabled) next.disabled = true;
+  });
+
+  observer.observe(next, {
+    attributes: true,
+    attributeFilter: ['disabled']
+  });
+
+  const positionEl = $('position');
+
+  if (positionEl) {
+    new MutationObserver(() => {
+      restoreForDataset();
+      refresh();
+    }).observe(positionEl, {
+      childList: true,
+      characterData: true,
+      subtree: true
+    });
+  }
+
+  selectReason('WAIT');
+  restoreForDataset();
+  history();
+  refresh();
+})(); + String(p.close)
+      : 'Waiting for chart...';
+
+    const blocked =
+      busy || !p || p.count >= candles.length;
+
+    $('step').disabled = blocked;
+    updateStepLabels();
+    $('v4Wait').disabled = blocked;
+    $('v4Reject').disabled = blocked;
+    $('v4Enter').disabled = blocked || !!entry;
+    $('v4Exit').disabled = blocked || !entry;
+
+    $('v4TradeStatus').textContent = entry
+      ? 'OPEN RESEARCH SHORT — candle ' +
+        entry.visible_candles +
+        ' at $' + Number(entry.cutoff_close).toFixed(2)
+      : 'Research position: none';
+
+    next.disabled = true;
+
+    for (const id of ['back', 'reset', 'initial']) {
+      if ($(id)) $(id).disabled = true;
+    }
+
+    if ($('file')) {
+      $('file').disabled = records.length > 0;
+    }
+
+    $('v4Export').disabled = !records.length;
+  }
+
+  function recordAndReveal(decision) {
+    if (busy) return;
+
+    const before = position();
+    const entry = activeEntry();
+
+    if (!before || before.count >= candles.length) {
+      message('End of dataset.');
+      return;
+    }
+
+    if (!sessionKey || !storage) {
+      message('Storage is not ready.');
+      return;
+    }
+
+    if (decision === 'EXIT_SHORT' && !entry) {
+      message('No open research SHORT to exit.');
+      return;
+    }
+
+    if (decision === 'ENTER_SHORT' && entry) {
+      message('A research SHORT is already open.');
+      return;
+    }
+
+    const reason = decision === 'WAIT'
+      ? 'NO_ENTRY_YET'
+      : $('v4Reason').value;
+
+    const allowed =
+      decision === 'ENTER_SHORT' ? entryReasons :
+      decision === 'EXIT_SHORT' ? exitReasons :
+      decision === 'REJECT_SHORT_CANDIDATE'
+        ? rejectReasons : [];
+
+    if (decision !== 'WAIT' &&
+        !allowed.includes(reason)) {
+      message('Select a valid reason.');
+      return;
+    }
+
+    const note = $('v4Note').value.trim();
+
+    if (reason === 'OTHER' && !note) {
+      message('Please describe the OTHER reason.');
+      return;
+    }
+
+    const commission = Number($('v4Commission').value);
+
+    if (decision === 'EXIT_SHORT' &&
+        (!Number.isFinite(commission) ||
+         commission < 0 || commission > 10)) {
+      message('Invalid commission percentage.');
+      return;
+    }
+
+    const record = {
+      schema: VERSION,
+      symbol: selectedSymbol,
+      broker_id: selectedBroker,
+      timeframe: selectedTimeframe,
+      source_file:
+        typeof sourceName === 'string' ? sourceName : '',
+      research_direction: 'SHORT',
+      cutoff_unix: before.time,
+      cutoff_utc: before.utc,
+      cutoff_close: before.close,
+      visible_candles: before.count,
+      decision,
+      reason,
+      human_evidence: note,
+      frozen_at_utc: new Date().toISOString(),
+      ai_assessment: null,
+      outcome: null
+    };
+
+    if (decision === 'EXIT_SHORT') {
+      const entryPrice = Number(entry.cutoff_close);
+      const exitPrice = before.close;
+
+      if (!(entryPrice > 0 && exitPrice > 0)) {
+        message('Invalid trade prices.');
+        return;
+      }
+
+      const gross =
+        100 * (entryPrice - exitPrice) / entryPrice;
+
+      record.trade_result = {
+        research_only: true,
+        entry_cutoff_unix: entry.cutoff_unix,
+        entry_cutoff_utc: entry.cutoff_utc,
+        entry_visible_candles: entry.visible_candles,
+        entry_close: entryPrice,
+        exit_close: exitPrice,
+        exit_cutoff_unix: before.time,
+        exit_cutoff_utc: before.utc,
+        commission_pct_per_side: commission,
+        gross_pct: gross,
+        net_pct: gross - 2 * commission,
+        execution_assumption:
+          'Candle-close paper prices; no slippage, ' +
+          'borrow fees or actual fills'
+      };
+    }
+
+    busy = true;
+    refresh();
+
+    try {
+      // Save the decision BEFORE revealing future candles.
+      records.push(record);
+
+      if (!persist()) {
+        records.pop();
+        return;
+      }
+
+      const revealCount = Math.min(
+        selectedStep(),
+        candles.length - before.count
+      );
+
+      visible = before.count + revealCount;
+      render();
+
+      const after = position();
+
+      if (!after || after.count <= before.count) {
+        throw Error('Replay did not advance');
+      }
+
+      const pct =
+        100 * (after.close - before.close) / before.close;
+
+      record.outcome = {
+        revealed_to_unix: after.time,
+        revealed_to_utc: after.utc,
+        revealed_candles: after.count - before.count,
+        start_close: before.close,
+        end_close: after.close,
+        price_change_pct: pct,
+        direction:
+          pct > 0 ? 'Price rose' :
+          pct < 0 ? 'Price fell' :
+          'Price unchanged',
+        recorded_at_utc: new Date().toISOString()
+      };
+
+      if (!persist()) {
+        message(
+          'Outcome save failed. Export research now.'
+        );
+        return;
+      }
+
+      history();
+      $('v4Note').value = '';
+      pending = null;
+      selectReason('WAIT');
+
+      message(
+        decision +
+        ' saved. ' + revealCount +
+        ' candle(s) revealed.'
       );
 
     } catch (e) {
