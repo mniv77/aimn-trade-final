@@ -665,18 +665,23 @@
     const blocked =
       busy || !p || p.count >= candles.length;
 
-    $('step').disabled = blocked;
+    $('step').disabled = blocked || !!pending;
     updateStepLabels();
-    $('v4Wait').disabled = blocked;
-    $('v4Reject').disabled = blocked;
-    $('v4Enter').disabled = blocked || !!entry;
-    $('v4Exit').disabled = blocked || !entry;
+    $('v4Wait').disabled = blocked || !!pending;
+    $('v4Confirm').disabled = blocked || !pending;
+    $('v4Cancel').disabled = blocked || !pending;
+    $('v4Confirm').textContent = pending ? 'CONFIRM ' + pending + ' · Next ' + selectedStep() : 'Confirm selected decision';
+    $('v4Reject').disabled = blocked || !!pending;
+    $('v4Enter').disabled = blocked || !!entry || !!pending;
+    $('v4Exit').disabled = blocked || !entry || !!pending;
 
+    $('v4TradeStatus').style.fontWeight = '700';
+    $('v4TradeStatus').style.fontSize = '1.2rem';
     $('v4TradeStatus').textContent = entry
       ? 'OPEN RESEARCH SHORT — candle ' +
         entry.visible_candles +
         ' at $' + Number(entry.cutoff_close).toFixed(2)
-      : 'Research position: none';
+      : 'Research position: FLAT';
 
     next.disabled = true;
 
@@ -872,23 +877,28 @@
   }
 
   function confirmDecision(action) {
-    if (pending === action) {
-      pending = null;
-      recordAndReveal(action);
-      return;
-    }
-
+    if (busy || pending) return;
     pending = action;
     selectReason(action);
 
     message(
       action +
-      ' selected. Review the reason, then click ' +
-      action + ' AGAIN to save and reveal.'
+      ' selected. Review the reason, then click CONFIRM to save and reveal.'
     );
+    refresh();
   }
 
+  $('v4Confirm').onclick = () => {
+    if (pending && !busy) recordAndReveal(pending);
+  };
+  $('v4Cancel').onclick = () => {
+    pending = null;
+    selectReason('WAIT');
+    refresh();
+    message('Selection cancelled. No candle revealed.');
+  };
   $('v4Wait').onclick = () => {
+    if (pending || busy) return;
     pending = null;
     selectReason('WAIT');
     recordAndReveal('WAIT');
@@ -909,8 +919,7 @@
   $('v4Reason').onchange = () => {
     if (pending) {
       message(
-        'Reason updated. Click ' +
-        pending + ' again to confirm.'
+        'Reason updated. Click CONFIRM to save ' + pending + '.'
       );
     }
   };
