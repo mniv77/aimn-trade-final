@@ -1,6 +1,6 @@
 
 /*
- AIMn SHORT Entry / Exit Visual Research V4.2
+ AIMn SHORT Entry / Exit Visual Research V4.5
  Research only. NO REAL ORDERS.
  Compatible with existing V4 browser storage.
 */
@@ -45,10 +45,10 @@
   panel.id = 'trendNoiseResearch';
 
   panel.innerHTML = `
-    <h2>AIMn — SHORT Entry / Exit Research V4.2</h2>
+    <h2>AIMn — SHORT Entry / Exit Research V4.5</h2>
     <p>
       Blind visual research only.
-      Decisions are saved before the next five candles appear.
+      Decisions are saved before the selected candles appear.
       No real trading orders.
     </p>
 
@@ -57,22 +57,26 @@
 
     <div class="row" style="gap:12px;flex-wrap:wrap">
       <button id="v4Wait" type="button">
-        WAIT · Next 5
+        WAIT · Next 1
       </button>
       <button id="v4Enter" type="button"
         style="background:#176b56">
-        ENTER_SHORT · Next 5
+        ENTER_SHORT · Next 1
       </button>
       <button id="v4Exit" type="button"
         style="background:#8b3651">
-        EXIT_SHORT · Next 5
+        EXIT_SHORT · Next 1
       </button>
       <button id="v4Reject" type="button"
         style="background:#91511d">
-        REJECT · Next 5
+        REJECT · Next 1
       </button>
     </div>
 
+    <div class="row" style="margin-top:12px">
+      <button id="v4Confirm" type="button" disabled>Confirm selected decision</button>
+      <button id="v4Cancel" type="button" disabled>Cancel selection</button>
+    </div>
     <div class="row"
       style="margin-top:12px;gap:12px;flex-wrap:wrap">
       <label>
@@ -115,7 +119,7 @@
       </label>
 
       <label>
-        Optional observation
+        <span id="v4NoteLabel">Optional observation</span>
         <input id="v4Note" type="text" size="44"
           placeholder="Visible evidence only">
       </label>
@@ -150,11 +154,12 @@
       <table>
         <thead>
           <tr>
+            <th>Candle #</th>
             <th>UTC cutoff</th>
             <th>Decision</th>
             <th>Reason</th>
             <th>Evidence / Trade result</th>
-            <th>Next 5 candles</th>
+            <th>Revealed candles</th>
             <th>Audit</th>
           </tr>
         </thead>
@@ -192,6 +197,7 @@
 
   const message = s => {
     $('v4Message').textContent = s;
+    $('v4Message').style.fontWeight = '700';
   };
 
   function position() {
@@ -298,7 +304,7 @@
     const tbody = $('v4History');
     tbody.replaceChildren();
 
-    records.forEach(r => {
+    function renderRecord(r, target, decisionLabel = r.decision) {
       const tr = document.createElement('tr');
       const outcome = r.outcome;
 
@@ -316,8 +322,9 @@
       }
 
       const values = [
+        String(r.visible_candles),
         r.cutoff_utc,
-        r.decision,
+        decisionLabel,
         r.reason || '—',
         evidence,
         outcome
@@ -440,8 +447,47 @@
       }
 
       tr.appendChild(audit);
-      tbody.appendChild(tr);
-    });
+      target.appendChild(tr);
+    }
+
+    const groups = [];
+    let shortOpen = false;
+    for (const record of records) {
+      const label = record.decision === 'WAIT' && shortOpen ? 'HOLD SHORT' : record.decision;
+      const prior = groups[groups.length - 1];
+      const last = prior?.items[prior.items.length - 1];
+      if (record.decision === 'WAIT' && prior?.label === label &&
+          last?.decision === 'WAIT' && last.outcome &&
+          last.visible_candles + last.outcome.revealed_candles === record.visible_candles &&
+          last.cutoff_utc.slice(0,10) === record.cutoff_utc.slice(0,10)) {
+        prior.items.push(record);
+      } else {
+        groups.push({label, items:[record]});
+      }
+      if (record.decision === 'ENTER_SHORT') shortOpen = true;
+      if (record.decision === 'EXIT_SHORT') shortOpen = false;
+    }
+    for (const group of groups) {
+      const items = group.items;
+      if (items.length === 1) { renderRecord(items[0], tbody, group.label); continue; }
+      const first = items[0], last = items[items.length - 1];
+      const tr = document.createElement('tr');
+      const excluded = items.filter(x => x.accidental_click?.excluded_from_scoring).length;
+      const notes = items.filter(x => x.human_evidence).length;
+      const values = [first.visible_candles + '–' + last.visible_candles,
+        first.cutoff_utc.slice(0,10) + ' ' + first.cutoff_utc.slice(11,16) + '–' + last.cutoff_utc.slice(11,16),
+        group.label + ' (' + items.length + ')', 'NO_ENTRY_YET',
+        notes + ' observations; ' + excluded + ' excluded',
+        items.reduce((n,x) => n + (x.outcome?.revealed_candles || 0),0) + ' candles'];
+      for (const value of values) { const td = document.createElement('td'); td.textContent = value; tr.appendChild(td); }
+      const audit = document.createElement('td');
+      const toggle = document.createElement('button'); toggle.type = 'button'; toggle.textContent = 'Expand'; audit.appendChild(toggle); tr.appendChild(audit); tbody.appendChild(tr);
+      const detail = document.createElement('tr'); detail.hidden = true;
+      const cell = document.createElement('td'); cell.colSpan = 7;
+      const table = document.createElement('table'); const body = document.createElement('tbody');
+      table.appendChild(body); cell.appendChild(table); detail.appendChild(cell); tbody.appendChild(detail);
+      toggle.onclick = () => { detail.hidden = !detail.hidden; toggle.textContent = detail.hidden ? 'Expand' : 'Collapse'; if (!detail.hidden && !body.children.length) items.forEach(x => renderRecord(x, body, group.label)); };
+    }
 
     const excluded = records.filter(
       r => r.accidental_click?.excluded_from_scoring
@@ -512,6 +558,8 @@
     datasetId = id;
     sessionKey = keyFor(id);
     records = [];
+    pending = null;
+    selectReason('WAIT');
 
     if (!storage) {
       busy = true;
@@ -605,12 +653,45 @@
     }
 
     select.disabled = action === 'WAIT';
+    $('v4NoteLabel').textContent = action !== 'WAIT' && select.value === 'OTHER' ? 'Required explanation' : 'Optional observation';
 
     $('v4ReasonHint').textContent =
       action === 'WAIT'
-        ? 'WAIT saves NO_ENTRY_YET automatically.'
+        ? 'Choose ENTER_SHORT, EXIT_SHORT or REJECT to unlock reasons. WAIT / HOLD saves NO_ENTRY_YET for compatibility.'
         : 'Review the reason, then confirm ' + action + '.';
   }
+
+  function selectedStep() {
+    const n = Number($('step').value);
+    return Number.isInteger(n) && n >= 1 && n <= 5
+      ? n : 1;
+  }
+
+  function updateStepLabels() {
+    const p = position();
+    const n = p
+      ? Math.min(selectedStep(), candles.length - p.count)
+      : selectedStep();
+
+    for (const [id, label] of [
+      ['v4Wait', activeEntry() ? 'HOLD SHORT' : 'WAIT'],
+      ['v4Enter', 'ENTER_SHORT'],
+      ['v4Exit', 'EXIT_SHORT'],
+      ['v4Reject', 'REJECT']
+    ]) {
+      $(id).textContent = label + ' · Next ' + n;
+    }
+  }
+
+  $('step').min = '1';
+  $('step').max = '5';
+  $('step').step = '1';
+  $('step').value = '1';
+
+  $('step').addEventListener('change', () => {
+    $('step').value = String(selectedStep());
+    refresh();
+  });
 
   function refresh() {
     if (restoring) return;
@@ -620,26 +701,33 @@
 
     $('simplePosition').textContent = p
       ? selectedSymbol + ' · ' + p.utc +
-        ' · Candle ' + p.count + ' / ' + candles.length
+        ' · Candle ' + p.count + ' / ' + candles.length + ' · Close $' + String(p.close)
       : 'Waiting for chart...';
 
     const blocked =
       busy || !p || p.count >= candles.length;
 
-    $('v4Wait').disabled = blocked;
-    $('v4Reject').disabled = blocked;
-    $('v4Enter').disabled = blocked || !!entry;
-    $('v4Exit').disabled = blocked || !entry;
+    $('step').disabled = blocked || !!pending;
+    updateStepLabels();
+    $('v4Wait').disabled = blocked || !!pending;
+    $('v4Confirm').disabled = blocked || !pending;
+    $('v4Cancel').disabled = blocked || !pending;
+    $('v4Confirm').textContent = pending ? 'CONFIRM ' + pending + ' · Next ' + selectedStep() : 'Confirm selected decision';
+    $('v4Reject').disabled = blocked || !!pending;
+    $('v4Enter').disabled = blocked || !!entry || !!pending;
+    $('v4Exit').disabled = blocked || !entry || !!pending;
 
+    $('v4TradeStatus').style.fontWeight = '700';
+    $('v4TradeStatus').style.fontSize = '1.2rem';
     $('v4TradeStatus').textContent = entry
       ? 'OPEN RESEARCH SHORT — candle ' +
         entry.visible_candles +
         ' at $' + Number(entry.cutoff_close).toFixed(2)
-      : 'Research position: none';
+      : 'Research position: FLAT';
 
     next.disabled = true;
 
-    for (const id of ['back', 'reset', 'step', 'initial']) {
+    for (const id of ['back', 'reset', 'initial']) {
       if ($(id)) $(id).disabled = true;
     }
 
@@ -771,7 +859,7 @@
       }
 
       const revealCount = Math.min(
-        5,
+        selectedStep(),
         candles.length - before.count
       );
 
@@ -815,7 +903,8 @@
 
       message(
         decision +
-        ' saved. Next five candles revealed.'
+        ' saved. ' + revealCount +
+        ' candle(s) revealed.'
       );
 
     } catch (e) {
@@ -830,23 +919,28 @@
   }
 
   function confirmDecision(action) {
-    if (pending === action) {
-      pending = null;
-      recordAndReveal(action);
-      return;
-    }
-
+    if (busy || pending) return;
     pending = action;
     selectReason(action);
 
     message(
       action +
-      ' selected. Review the reason, then click ' +
-      action + ' AGAIN to save and reveal.'
+      ' selected. Review the reason, then click CONFIRM to save and reveal.'
     );
+    refresh();
   }
 
+  $('v4Confirm').onclick = () => {
+    if (pending && !busy) recordAndReveal(pending);
+  };
+  $('v4Cancel').onclick = () => {
+    pending = null;
+    selectReason('WAIT');
+    refresh();
+    message('Selection cancelled. No candle revealed.');
+  };
   $('v4Wait').onclick = () => {
+    if (pending || busy) return;
     pending = null;
     selectReason('WAIT');
     recordAndReveal('WAIT');
@@ -865,10 +959,10 @@
   };
 
   $('v4Reason').onchange = () => {
+    $('v4NoteLabel').textContent = $('v4Reason').value === 'OTHER' ? 'Required explanation' : 'Optional observation';
     if (pending) {
       message(
-        'Reason updated. Click ' +
-        pending + ' again to confirm.'
+        'Reason updated. Click CONFIRM to save ' + pending + '.'
       );
     }
   };
