@@ -1,0 +1,353 @@
+{
+  "experiment": "EXP40BU",
+  "events": 12,
+  "helpful": 7,
+  "harmful": 5,
+  "bt_events_sha256": "7aa66e4845699268fcc6dd3186cc596fc8993ba4da17e3e665ff5218b5e8869a",
+  "bt_source_sha256": "bb2fee299a5e066a656dd16357d5a380b2cd1d8c3d1a57e805fac3081c86d47f",
+  "source_hashes": {
+    "kiss/results/exp40br_protection_attribution/trades.csv": "bbade0aca71f10f6a576d6f46a752ef313aa8483bd7cfc89e4cc8f0db7ed801e",
+    "kiss/results/exp40bk_protected_replay/trades.csv": "7befe96ed58b1c64bb871a71553d087dd600d7f28a9ab0c195e3987968220713",
+    "instance/exp40bq_matched_feed_data/full_session_minutes.json": "438911b3b304a6d5d600a0539f068d27b78e0ca0d7bd6c7944875ad50b51a915",
+    "instance/exp40bk_full_session_data/full_session_minutes.json": "017c56d84b0901afec0705e4939f59f338dcd09c65630f61e76d293ce27d5666"
+  },
+  "bt_feature_parity": true,
+  "notes": [
+    "Descriptive historical event-conditioned audit; no strategy replay or threshold selection.",
+    "PRE uses 09:30 through 09:34; ARM includes the completed arming candle; EXIT excludes the exit candle.",
+    "Velocity is close displacement divided by elapsed close-to-close minute intervals, not entry-to-close return. One candle gives undefined velocity and efficiency.",
+    "Unequal window lengths remain a limitation. Outcome labels are retrospective and never recognition inputs."
+  ],
+  "comparisons": [
+    {
+      "feature": "pre_signed_short_efficiency",
+      "helpful_n": 7,
+      "helpful_median": 0.91608392,
+      "helpful_min": 0.36950904,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": -0.09871245,
+      "harmful_min": -0.20338983,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "pre_close_velocity_pct_per_min",
+      "helpful_n": 7,
+      "helpful_median": 0.12515506,
+      "helpful_min": 0.05067495,
+      "helpful_max": 0.23365056,
+      "harmful_n": 5,
+      "harmful_median": -0.01319019,
+      "harmful_min": -0.02733236,
+      "harmful_max": 0.16123736
+    },
+    {
+      "feature": "pre_recovery_to_decline",
+      "helpful_n": 7,
+      "helpful_median": 0.04545455,
+      "helpful_min": 0.0,
+      "helpful_max": 0.72631579,
+      "harmful_n": 5,
+      "harmful_median": 0.85106383,
+      "harmful_min": 0.0,
+      "harmful_max": 1.28723404
+    },
+    {
+      "feature": "pre_falling_high_fraction",
+      "helpful_n": 7,
+      "helpful_median": 0.75,
+      "helpful_min": 0.5,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 0.75,
+      "harmful_min": 0.5,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "pre_falling_low_fraction",
+      "helpful_n": 7,
+      "helpful_median": 0.75,
+      "helpful_min": 0.25,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": 0.25,
+      "harmful_max": 0.75
+    },
+    {
+      "feature": "pre_falling_close_fraction",
+      "helpful_n": 7,
+      "helpful_median": 0.75,
+      "helpful_min": 0.5,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": 0.25,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "arm_signed_short_efficiency",
+      "helpful_n": 5,
+      "helpful_median": 0.75,
+      "helpful_min": 0.16898608,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.88607595,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "arm_close_velocity_pct_per_min",
+      "helpful_n": 5,
+      "helpful_median": 0.08481271,
+      "helpful_min": 0.01258029,
+      "helpful_max": 0.40632054,
+      "harmful_n": 5,
+      "harmful_median": 0.15535755,
+      "harmful_min": 0.08231033,
+      "harmful_max": 0.19721921
+    },
+    {
+      "feature": "arm_recovery_to_decline",
+      "helpful_n": 5,
+      "helpful_median": 0.14666667,
+      "helpful_min": 0.0,
+      "helpful_max": 0.69117647,
+      "harmful_n": 5,
+      "harmful_median": 0.0,
+      "harmful_min": 0.0,
+      "harmful_max": 0.06428571
+    },
+    {
+      "feature": "arm_falling_high_fraction",
+      "helpful_n": 5,
+      "helpful_median": 0.75,
+      "helpful_min": 0.4,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 1.0,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "arm_falling_low_fraction",
+      "helpful_n": 5,
+      "helpful_median": 0.6,
+      "helpful_min": 0.5,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.0,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "arm_falling_close_fraction",
+      "helpful_n": 5,
+      "helpful_median": 0.75,
+      "helpful_min": 0.53333333,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.75,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "exit_signed_short_efficiency",
+      "helpful_n": 6,
+      "helpful_median": 0.34558608,
+      "helpful_min": 0.08310992,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.88607595,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "exit_close_velocity_pct_per_min",
+      "helpful_n": 6,
+      "helpful_median": 0.038728095,
+      "helpful_min": 0.01258029,
+      "helpful_max": 0.40632054,
+      "harmful_n": 5,
+      "harmful_median": 0.15535755,
+      "harmful_min": 0.08231033,
+      "harmful_max": 0.19721921
+    },
+    {
+      "feature": "exit_recovery_to_decline",
+      "helpful_n": 6,
+      "helpful_median": 0.33674877000000003,
+      "helpful_min": 0.0,
+      "helpful_max": 0.75396825,
+      "harmful_n": 5,
+      "harmful_median": 0.0,
+      "harmful_min": 0.0,
+      "harmful_max": 0.06428571
+    },
+    {
+      "feature": "exit_falling_high_fraction",
+      "helpful_n": 6,
+      "helpful_median": 0.775,
+      "helpful_min": 0.4,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 1.0,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "exit_falling_low_fraction",
+      "helpful_n": 6,
+      "helpful_median": 0.675,
+      "helpful_min": 0.42857143,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.0,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "exit_falling_close_fraction",
+      "helpful_n": 6,
+      "helpful_median": 0.657142855,
+      "helpful_min": 0.5,
+      "helpful_max": 1.0,
+      "harmful_n": 5,
+      "harmful_median": 1.0,
+      "harmful_min": 0.75,
+      "harmful_max": 1.0
+    },
+    {
+      "feature": "arm_minus_pre_signed_short_efficiency",
+      "helpful_n": 5,
+      "helpful_median": -0.22953964,
+      "helpful_min": -0.83101392,
+      "helpful_max": 0.63049096,
+      "harmful_n": 5,
+      "harmful_median": 1.09871245,
+      "harmful_min": -0.11392405,
+      "harmful_max": 1.20338983
+    },
+    {
+      "feature": "arm_minus_pre_close_velocity_pct_per_min",
+      "helpful_n": 5,
+      "helpful_median": -0.06675854,
+      "helpful_min": -0.15287511,
+      "helpful_max": 0.22159345,
+      "harmful_n": 5,
+      "harmful_median": 0.14727367,
+      "harmful_min": -0.07892703,
+      "harmful_max": 0.21380887
+    },
+    {
+      "feature": "arm_minus_pre_recovery_to_decline",
+      "helpful_n": 5,
+      "helpful_median": 0.13622281,
+      "helpful_min": -0.53744493,
+      "helpful_max": 0.69117647,
+      "harmful_n": 5,
+      "harmful_median": -0.85106383,
+      "harmful_min": -1.28723404,
+      "harmful_max": 0.06428571
+    },
+    {
+      "feature": "arm_minus_pre_falling_high_fraction",
+      "helpful_n": 5,
+      "helpful_median": 0.0,
+      "helpful_min": -0.35,
+      "helpful_max": 0.25,
+      "harmful_n": 5,
+      "harmful_median": 0.25,
+      "harmful_min": 0.0,
+      "harmful_max": 0.5
+    },
+    {
+      "feature": "arm_minus_pre_falling_low_fraction",
+      "helpful_n": 5,
+      "helpful_median": -0.15,
+      "helpful_min": -0.5,
+      "helpful_max": 0.75,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": -0.25,
+      "harmful_max": 0.5
+    },
+    {
+      "feature": "arm_minus_pre_falling_close_fraction",
+      "helpful_n": 5,
+      "helpful_median": 0.0,
+      "helpful_min": -0.46666667,
+      "helpful_max": 0.5,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": -0.25,
+      "harmful_max": 0.75
+    },
+    {
+      "feature": "exit_minus_pre_signed_short_efficiency",
+      "helpful_n": 6,
+      "helpful_median": -0.566548625,
+      "helpful_min": -0.83101392,
+      "helpful_max": 0.63049096,
+      "harmful_n": 5,
+      "harmful_median": 1.09871245,
+      "harmful_min": -0.11392405,
+      "harmful_max": 1.20338983
+    },
+    {
+      "feature": "exit_minus_pre_close_velocity_pct_per_min",
+      "helpful_n": 6,
+      "helpful_median": -0.090214525,
+      "helpful_min": -0.18669531,
+      "helpful_max": 0.22159345,
+      "harmful_n": 5,
+      "harmful_median": 0.14727367,
+      "harmful_min": -0.07892703,
+      "harmful_max": 0.21380887
+    },
+    {
+      "feature": "exit_minus_pre_recovery_to_decline",
+      "helpful_n": 6,
+      "helpful_median": 0.308799565,
+      "helpful_min": -0.53744493,
+      "helpful_max": 0.69117647,
+      "harmful_n": 5,
+      "harmful_median": -0.85106383,
+      "harmful_min": -1.28723404,
+      "harmful_max": 0.06428571
+    },
+    {
+      "feature": "exit_minus_pre_falling_high_fraction",
+      "helpful_n": 6,
+      "helpful_median": -0.089285715,
+      "helpful_min": -0.35,
+      "helpful_max": 0.25,
+      "harmful_n": 5,
+      "harmful_median": 0.25,
+      "harmful_min": 0.0,
+      "harmful_max": 0.5
+    },
+    {
+      "feature": "exit_minus_pre_falling_low_fraction",
+      "helpful_n": 6,
+      "helpful_median": -0.075,
+      "helpful_min": -0.57142857,
+      "helpful_max": 0.75,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": -0.25,
+      "harmful_max": 0.5
+    },
+    {
+      "feature": "exit_minus_pre_falling_close_fraction",
+      "helpful_n": 6,
+      "helpful_median": -0.017857145,
+      "helpful_min": -0.46666667,
+      "helpful_max": 0.5,
+      "harmful_n": 5,
+      "harmful_median": 0.5,
+      "harmful_min": -0.25,
+      "harmful_max": 0.75
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "experiment": "EXP40BY",
+  "trades": 29,
+  "control_outcomes": {
+    "LOSS": 20,
+    "WIN": 9
+  },
+  "context_candles": 9438,
+  "trend_pairs": [
+    {
+      "trend_pair": "LONG/LONG",
+      "trades": 8,
+      "winners": 4,
+      "losers": 4,
+      "net_sum_pct": -0.060337
+    },
+    {
+      "trend_pair": "SHORT/LONG",
+      "trades": 16,
+      "winners": 4,
+      "losers": 12,
+      "net_sum_pct": -1.68823
+    },
+    {
+      "trend_pair": "SHORT/SHORT",
+      "trades": 5,
+      "winners": 1,
+      "losers": 4,
+      "net_sum_pct": 0.038522
+    }
+  ],
+  "source_hashes": {
+    "instance/exp40bq_matched_feed_data/nvda_jun_aug_2026_5m_iex.json": "77f8abdd98898dbe42710cd0291abf1f119193e92a6738284a4fe05b6f2e53d1",
+    "kiss/visual_research/independent_holdout_exp127/nvda_sep_oct_2026_5m_iex.json": "3e944cd4cdeba1adb650804a0a3e81d5355c225d9ad05546176b1de8ef9e9718",
+    "kiss/visual_research/independent_holdout_exp144/nvda_nov_2026_5m_iex.json": "d038f8c34226810c0ef397fee3a393c2757535f12e5243da7f35674ac548d3ec",
+    "kiss/visual_research/independent_holdout_exp40l/nvda_2026-11-16_2026-11-25_5m_iex.json": "eabb5477fc612d1d7ad21973282bc2a527c94da26fefdb9931172c89950b572d",
+    "kiss/results/exp40br_protection_attribution/trades.csv": "bbade0aca71f10f6a576d6f46a752ef313aa8483bd7cfc89e4cc8f0db7ed801e",
+    "kiss/results/exp40bk_protected_replay/trades.csv": "7befe96ed58b1c64bb871a71553d087dd600d7f28a9ab0c195e3987968220713"
+  },
+  "context_module_sha256": "804e4c90b2993679638dc7ae1a2b99c89f1bd1ddc2dbb2e91e5f974bf0232e1b",
+  "notes": [
+    "Historical descriptive audit; no replay or threshold selection. Control labels are BR1/BK1, not baseline BR0/BK0.",
+    "All IEX context datasets concatenated chronologically, including November warmup. This context is not a claim of exact original indicator-history parity.",
+    "Snapshots calculated on prefixes only. Major snapshot uses previous completed 30-minute candle; local uses completed opening five-minute candle. Prior-session range is not a confirmed swing-pivot model.",
+    "Calendar coverage inherited from fingerprinted files; no independent calendar verification. No orders or production changes."
+  ]
+}

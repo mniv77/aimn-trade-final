@@ -1,0 +1,89 @@
+{
+  "experiment": "EXP40CB",
+  "source_hashes": {
+    "instance/exp40bq_matched_feed_data/nvda_jun_aug_2026_5m_iex.json": "77f8abdd98898dbe42710cd0291abf1f119193e92a6738284a4fe05b6f2e53d1",
+    "instance/exp40bq_matched_feed_data/full_session_minutes.json": "438911b3b304a6d5d600a0539f068d27b78e0ca0d7bd6c7944875ad50b51a915"
+  },
+  "be_module_sha256": "fb07e56791314989d93420fb8f0fae78dd2b9a3740ad48f244723a0f34c2e812",
+  "exact_bq_candidate_parity": true,
+  "opening_groups_matched": 120,
+  "fee_proxy_pct": 0.2,
+  "results": {
+    "original_candidates": {
+      "sessions": 18,
+      "structural_confirmation": 9,
+      "terminal_covers_fee": 9,
+      "excursion_covers_fee": 12,
+      "median_terminal_short_pct": 0.165159
+    },
+    "other_sessions": {
+      "sessions": 41,
+      "structural_confirmation": 3,
+      "terminal_covers_fee": 16,
+      "excursion_covers_fee": 27,
+      "median_terminal_short_pct": 0.09426
+    },
+    "unknown_prior_close": {
+      "sessions": 1,
+      "structural_confirmation": 0,
+      "terminal_covers_fee": 0,
+      "excursion_covers_fee": 1,
+      "median_terminal_short_pct": -0.26106
+    }
+  },
+  "gap_body_groups": {
+    "GAP_UP_BEARISH": {
+      "sessions": 18,
+      "structural_confirmation": 9,
+      "terminal_covers_fee": 9,
+      "excursion_covers_fee": 12,
+      "median_terminal_short_pct": 0.165159
+    },
+    "GAP_UP_NONBEARISH": {
+      "sessions": 16,
+      "structural_confirmation": 1,
+      "terminal_covers_fee": 8,
+      "excursion_covers_fee": 12,
+      "median_terminal_short_pct": 0.184182
+    },
+    "GAP_NONPOSITIVE_BEARISH": {
+      "sessions": 13,
+      "structural_confirmation": 2,
+      "terminal_covers_fee": 3,
+      "excursion_covers_fee": 5,
+      "median_terminal_short_pct": -0.08306
+    },
+    "GAP_NONPOSITIVE_NONBEARISH": {
+      "sessions": 12,
+      "structural_confirmation": 0,
+      "terminal_covers_fee": 5,
+      "excursion_covers_fee": 10,
+      "median_terminal_short_pct": 0.178423
+    }
+  },
+  "unselected_terminal_fee_proxy_dates": [
+    "2026-06-05",
+    "2026-06-15",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-02",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-24",
+    "2026-07-29",
+    "2026-07-31",
+    "2026-08-07",
+    "2026-08-12",
+    "2026-08-13"
+  ],
+  "notes": [
+    "Historical discovery only; no fitting or new rules.",
+    "BE simple-price denominator and 0.2% fee proxy retained for comparability, not inverse-return replay P&L.",
+    "All future fields are retrospective labels only. No stop or fill simulation; unselected opportunities are not proven missed profitable trades.",
+    "First session has unknown previous close. Missing August 14 13:06 minute lies outside opening evaluation window.",
+    "No orders or production changes."
+  ]
+}

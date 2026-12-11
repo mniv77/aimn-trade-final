@@ -1,0 +1,62 @@
+{
+  "experiment": "EXP40CG",
+  "source_hashes": {
+    "nvda_jun_aug_2026_5m_iex.json": "77f8abdd98898dbe42710cd0291abf1f119193e92a6738284a4fe05b6f2e53d1",
+    "full_session_minutes.json": "438911b3b304a6d5d600a0539f068d27b78e0ca0d7bd6c7944875ad50b51a915"
+  },
+  "cd_engine_sha256": "cbaca8b38e3fda5bcc0b947d6090604ad94f1c032c0d0613eed47ed825fce739",
+  "cd2_exact_parity": true,
+  "late_peak_sessions": 15,
+  "entries": 13,
+  "parameters": {
+    "fee_pct": 0.2,
+    "stop": 0.015,
+    "rsi_rescue_above": 80
+  },
+  "results": {
+    "CG0": {
+      "trades": 13,
+      "winners": 7,
+      "losers": 6,
+      "flat": 0,
+      "net_sum_pct": -1.914116,
+      "inverse_net_sum_pct": -1.884443,
+      "exits": {
+        "PROFIT_AWARE_UUU": 10,
+        "RSI_EMERGENCY": 1,
+        "TIME_1000": 2
+      }
+    },
+    "CG1": {
+      "trades": 13,
+      "winners": 4,
+      "losers": 9,
+      "flat": 0,
+      "net_sum_pct": -2.984035,
+      "inverse_net_sum_pct": -2.97088,
+      "exits": {
+        "PROFIT_AWARE_UUU": 7,
+        "STRUCTURAL_INVALIDATION": 6
+      }
+    },
+    "CG2": {
+      "trades": 13,
+      "winners": 6,
+      "losers": 7,
+      "flat": 0,
+      "net_sum_pct": -1.808282,
+      "inverse_net_sum_pct": -1.790281,
+      "exits": {
+        "PROFIT_AWARE_UUU": 9,
+        "STRUCTURAL_INVALIDATION": 3,
+        "TIME_1000": 1
+      }
+    }
+  },
+  "notes": [
+    "Selected historical discovery cohort; structural boundaries chosen after prior outcome inspection. No independent validation.",
+    "CG1/CG2 add a strict completed close above the fixed signal/preceding high respectively. Next-minute open execution.",
+    "Existing CD2 stop, RSI and profit-aware UUU retained; no trailing. RSI then UUU then structural invalidation priority for simultaneous close signals.",
+    "Simple price net return retained for parity; inverse return also reported. 10:00 open fallback. No slippage beyond stop gap model. No orders or production edits."
+  ]
+}

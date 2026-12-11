@@ -1,0 +1,75 @@
+{
+  "experiment": "EXP40CD",
+  "source_hashes": {
+    "nvda_jun_aug_2026_5m_iex.json": "77f8abdd98898dbe42710cd0291abf1f119193e92a6738284a4fe05b6f2e53d1",
+    "full_session_minutes.json": "438911b3b304a6d5d600a0539f068d27b78e0ca0d7bd6c7944875ad50b51a915"
+  },
+  "reference_parity": true,
+  "late_peak_sessions": 15,
+  "entries": 13,
+  "no_signal": 2,
+  "parameters": {
+    "fee_pct": 0.2,
+    "stop": 0.015,
+    "trail": 0.005,
+    "rsi_rescue_above": 80
+  },
+  "results": {
+    "CD0": {
+      "trades": 13,
+      "winners": 3,
+      "losers": 10,
+      "flat": 0,
+      "net_sum_pct": -2.74274,
+      "inverse_net_sum_pct": -2.733268,
+      "exits": {
+        "UUU": 13
+      }
+    },
+    "CD1": {
+      "trades": 13,
+      "winners": 7,
+      "losers": 6,
+      "flat": 0,
+      "net_sum_pct": -1.61656,
+      "inverse_net_sum_pct": -1.592594,
+      "exits": {
+        "PROFIT_AWARE_UUU": 10,
+        "TIME_1000": 3
+      }
+    },
+    "CD2": {
+      "trades": 13,
+      "winners": 7,
+      "losers": 6,
+      "flat": 0,
+      "net_sum_pct": -1.914116,
+      "inverse_net_sum_pct": -1.884443,
+      "exits": {
+        "PROFIT_AWARE_UUU": 10,
+        "RSI_EMERGENCY": 1,
+        "TIME_1000": 2
+      }
+    },
+    "CD3": {
+      "trades": 13,
+      "winners": 2,
+      "losers": 11,
+      "flat": 0,
+      "net_sum_pct": -4.398261,
+      "inverse_net_sum_pct": -4.390295,
+      "exits": {
+        "PROFIT_AWARE_UUU": 4,
+        "TRAILING_REVERSE": 9
+      }
+    }
+  },
+  "notes": [
+    "Historical selected discovery cohort only. No parameter fitting or orders.",
+    "Simple-price return and fee coverage retained for exact diagnostic parity; inverse return also reported.",
+    "CD2 adds fixed stop and completed 5m RSI rescue; CD3 adds 1m trailing (no fee-recovery stop or other AA exits).",
+    "RSI uses continuous matched June-August 5m history, no future bars at decision time.",
+    "All scheduled exits next minute open; resting stops use adverse gap fill. Current-minute low never ratchets current-minute stop.",
+    "10:00 open fallback for all variants. No slippage beyond stop gap model."
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "experiment": "EXP40BQ",
+  "period": "JUN_AUG_IEX",
+  "sessions": 60,
+  "eligible_sessions": 59,
+  "candidates": 18,
+  "source_hashes": {
+    "aimn_exp40am_relative_trajectory_replay.py": "f19067752e1a917da0a277a9bf4e363e57632b9fced7eac8ce4f28a0c382b79f",
+    "aimn_exp40bk_protected_replay.py": "f65290ac150860005dcd6e42803d142b1d0cac106a128cec3d61759299993c52",
+    "aimn_exp40bo_exit_candle_recognition.py": "7f5c34ed3e1c728427872e87fda6090a5dafc91bb517effb63d4a8b3a2b45d92",
+    "instance/exp40bq_matched_feed_data/nvda_jun_aug_2026_5m_iex.json": "77f8abdd98898dbe42710cd0291abf1f119193e92a6738284a4fe05b6f2e53d1",
+    "instance/exp40bq_matched_feed_data/full_session_minutes.json": "438911b3b304a6d5d600a0539f068d27b78e0ca0d7bd6c7944875ad50b51a915",
+    "kiss/visual_research/aimn_nvda_candles.json": "020dd41d6a023f236d5bd62e38b98dc2e141a3761280c69aec7ec1c58f0d8f50"
+  },
+  "missing_minutes": [
+    "2026-08-14 13:06:00"
+  ],
+  "complete_groups_matched": 4679,
+  "all_positions_complete": true,
+  "results": {
+    "ALL": {
+      "BQ0": {
+        "trades": 18,
+        "winners": 8,
+        "losers": 10,
+        "flat": 0,
+        "net_sum_pct": 1.01937,
+        "extra_cost_net_pct": {
+          "0.02": 0.65937,
+          "0.05": 0.11937,
+          "0.1": -0.78063
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 13,
+          "V_PROFIT": 5
+        }
+      },
+      "BQ1": {
+        "trades": 18,
+        "winners": 2,
+        "losers": 9,
+        "flat": 7,
+        "net_sum_pct": -2.792263,
+        "extra_cost_net_pct": {
+          "0.02": -3.152263,
+          "0.05": -3.692263,
+          "0.1": -4.592263
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 11,
+          "FEE_RECOVERY_STOP": 7
+        }
+      },
+      "BQ2": {
+        "trades": 23,
+        "winners": 3,
+        "losers": 11,
+        "flat": 9,
+        "net_sum_pct": -3.429695,
+        "extra_cost_net_pct": {
+          "0.02": -3.889695,
+          "0.05": -4.579695,
+          "0.1": -5.729695
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 13,
+          "FEE_RECOVERY_STOP": 9,
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        }
+      }
+    },
+    "06": {
+      "BQ0": {
+        "trades": 4,
+        "winners": 1,
+        "losers": 3,
+        "flat": 0,
+        "net_sum_pct": 0.008924,
+        "extra_cost_net_pct": {
+          "0.02": -0.071076,
+          "0.05": -0.191076,
+          "0.1": -0.391076
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 4
+        }
+      },
+      "BQ1": {
+        "trades": 4,
+        "winners": 1,
+        "losers": 3,
+        "flat": 0,
+        "net_sum_pct": 0.085372,
+        "extra_cost_net_pct": {
+          "0.02": 0.005372,
+          "0.05": -0.114628,
+          "0.1": -0.314628
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 4
+        }
+      },
+      "BQ2": {
+        "trades": 4,
+        "winners": 1,
+        "losers": 3,
+        "flat": 0,
+        "net_sum_pct": 0.085372,
+        "extra_cost_net_pct": {
+          "0.02": 0.005372,
+          "0.05": -0.114628,
+          "0.1": -0.314628
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 4
+        }
+      }
+    },
+    "07": {
+      "BQ0": {
+        "trades": 5,
+        "winners": 3,
+        "losers": 2,
+        "flat": 0,
+        "net_sum_pct": 1.269996,
+        "extra_cost_net_pct": {
+          "0.02": 1.169996,
+          "0.05": 1.019996,
+          "0.1": 0.769996
+        },
+        "exit_reasons": {
+          "V_PROFIT": 2,
+          "TRAILING_REVERSE": 3
+        }
+      },
+      "BQ1": {
+        "trades": 5,
+        "winners": 0,
+        "losers": 3,
+        "flat": 2,
+        "net_sum_pct": -1.659031,
+        "extra_cost_net_pct": {
+          "0.02": -1.759031,
+          "0.05": -1.909031,
+          "0.1": -2.159031
+        },
+        "exit_reasons": {
+          "FEE_RECOVERY_STOP": 2,
+          "TRAILING_REVERSE": 3
+        }
+      },
+      "BQ2": {
+        "trades": 6,
+        "winners": 0,
+        "losers": 4,
+        "flat": 2,
+        "net_sum_pct": -2.14688,
+        "extra_cost_net_pct": {
+          "0.02": -2.26688,
+          "0.05": -2.44688,
+          "0.1": -2.74688
+        },
+        "exit_reasons": {
+          "FEE_RECOVERY_STOP": 2,
+          "TRAILING_REVERSE": 4
+        }
+      }
+    },
+    "08": {
+      "BQ0": {
+        "trades": 9,
+        "winners": 4,
+        "losers": 5,
+        "flat": 0,
+        "net_sum_pct": -0.25955,
+        "extra_cost_net_pct": {
+          "0.02": -0.43955,
+          "0.05": -0.70955,
+          "0.1": -1.15955
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 6,
+          "V_PROFIT": 3
+        }
+      },
+      "BQ1": {
+        "trades": 9,
+        "winners": 1,
+        "losers": 3,
+        "flat": 5,
+        "net_sum_pct": -1.218604,
+        "extra_cost_net_pct": {
+          "0.02": -1.398604,
+          "0.05": -1.668604,
+          "0.1": -2.118604
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 4,
+          "FEE_RECOVERY_STOP": 5
+        }
+      },
+      "BQ2": {
+        "trades": 13,
+        "winners": 2,
+        "losers": 4,
+        "flat": 7,
+        "net_sum_pct": -1.368187,
+        "extra_cost_net_pct": {
+          "0.02": -1.628187,
+          "0.05": -2.018187,
+          "0.1": -2.668187
+        },
+        "exit_reasons": {
+          "TRAILING_REVERSE": 5,
+          "FEE_RECOVERY_STOP": 7,
+          "SUPPLEMENTAL_HIGHER_HIGH": 1
+        }
+      }
+    }
+  },
+  "reentry_only": {
+    "trades": 5,
+    "winners": 1,
+    "losers": 2,
+    "flat": 2,
+    "net_sum_pct": -0.637432,
+    "extra_cost_net_pct": {
+      "0.02": -0.737432,
+      "0.05": -0.887432,
+      "0.1": -1.137432
+    },
+    "exit_reasons": {
+      "TRAILING_REVERSE": 2,
+      "FEE_RECOVERY_STOP": 2,
+      "SUPPLEMENTAL_HIGHER_HIGH": 1
+    }
+  },
+  "paired_deltas": {
+    "BQ1_minus_BQ0": {
+      "improved": 7,
+      "unchanged": 5,
+      "deteriorated": 6,
+      "net_sum_pct": -3.811633
+    },
+    "BQ2_minus_BQ1": {
+      "improved": 1,
+      "unchanged": 15,
+      "deteriorated": 2,
+      "net_sum_pct": -0.637432
+    }
+  },
+  "notes": [
+    "Historical discovery dates; not an independent holdout. First session excluded from entry candidates; indicator history retained.",
+    "BQ0=AA original five-minute protection; BQ1=BK2; BQ2=BO1. Frozen functions called directly, not reimplemented.",
+    "Inverse-price return, 0.20% round-trip commission. Trade sums are not portfolio returns. Extra costs are sensitivity only.",
+    "Missing minute while held or during recognition aborts. No production changes or orders."
+  ]
+}
