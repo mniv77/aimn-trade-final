@@ -1,0 +1,91 @@
+{
+  "experiment": "ACADEMY-005C",
+  "research_only": true,
+  "observations": 9360,
+  "margin": 0.05,
+  "min_shared": 6,
+  "target_results": {
+    "M001": {
+      "UNKNOWN": 6,
+      "NOT_EVALUATED": 3,
+      "AGREES": 8,
+      "DISAGREES": 9
+    },
+    "M002A": {
+      "UNKNOWN": 6,
+      "NOT_EVALUATED": 3,
+      "AGREES": 9,
+      "DISAGREES": 8
+    },
+    "M002B": {
+      "UNKNOWN": 7,
+      "NOT_EVALUATED": 3,
+      "AGREES": 9,
+      "DISAGREES": 7
+    }
+  },
+  "by_kind": {
+    "M001": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 5,
+        "DISAGREES": 2,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 1,
+        "AGREES": 3,
+        "DISAGREES": 7
+      }
+    },
+    "M002A": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 6,
+        "DISAGREES": 1,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 1,
+        "AGREES": 3,
+        "DISAGREES": 7
+      }
+    },
+    "M002B": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 6,
+        "DISAGREES": 1,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 2,
+        "AGREES": 3,
+        "DISAGREES": 6
+      }
+    }
+  },
+  "preferences": {
+    "M002A": {
+      "UNKNOWN": 736,
+      "ENTER_SHORT": 7044,
+      "EXIT_SHORT": 1580
+    },
+    "M002B": {
+      "UNKNOWN": 1193,
+      "ENTER_SHORT": 6798,
+      "EXIT_SHORT": 1369
+    }
+  },
+  "input_sha256": {
+    "features": "99fc9360fb702a719981d3192f3e83f8ce8d9b1ddb40ab9f81f44e6b67001d2b",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "bef8da3d01eed25c1bf685fb5cdfab83e7b7ab2e8fbe0a831e603ba5419bab9e"
+  },
+  "baseline_sha256": "10a70582dd0da00e82852dc932c975d832d94d9d9bc163c87c5f497595e78056",
+  "baseline_audit_sha256": "dfa857daf9ebe22eab9854602bdcd3beebdb329bc1a9bcb625d6dabc29147500",
+  "decision_policy": "DEVELOPMENT_ONLY_NO_TRADING_SIGNALS"
+}

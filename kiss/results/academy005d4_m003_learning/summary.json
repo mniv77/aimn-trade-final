@@ -1,0 +1,119 @@
+{
+  "experiment": "ACADEMY-005D4",
+  "research_only": true,
+  "observations": 9360,
+  "training_examples": 23,
+  "feature_groups": [
+    18,
+    46
+  ],
+  "group_weights": [
+    0.5,
+    0.5
+  ],
+  "minimum_shared_per_group": 6,
+  "margin": 0.05,
+  "target_results": {
+    "M001": {
+      "UNKNOWN": 6,
+      "NOT_EVALUATED": 3,
+      "AGREES": 8,
+      "DISAGREES": 9
+    },
+    "M002A": {
+      "UNKNOWN": 6,
+      "NOT_EVALUATED": 3,
+      "AGREES": 9,
+      "DISAGREES": 8
+    },
+    "M002B": {
+      "UNKNOWN": 7,
+      "NOT_EVALUATED": 3,
+      "AGREES": 9,
+      "DISAGREES": 7
+    },
+    "M003": {
+      "UNKNOWN": 8,
+      "NOT_EVALUATED": 3,
+      "AGREES": 11,
+      "DISAGREES": 4
+    }
+  },
+  "by_kind": {
+    "M001": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 5,
+        "DISAGREES": 2,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 1,
+        "AGREES": 3,
+        "DISAGREES": 7
+      }
+    },
+    "M002A": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 6,
+        "DISAGREES": 1,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 1,
+        "AGREES": 3,
+        "DISAGREES": 7
+      }
+    },
+    "M002B": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 5,
+        "AGREES": 6,
+        "DISAGREES": 1,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 2,
+        "AGREES": 3,
+        "DISAGREES": 6
+      }
+    },
+    "M003": {
+      "ENTER_SHORT": {
+        "UNKNOWN": 6,
+        "AGREES": 6,
+        "NOT_EVALUATED": 1
+      },
+      "EXIT_SHORT": {
+        "NOT_EVALUATED": 2,
+        "UNKNOWN": 2,
+        "AGREES": 5,
+        "DISAGREES": 4
+      }
+    }
+  },
+  "preferences": {
+    "UNKNOWN": 1650,
+    "ENTER_SHORT": 5863,
+    "EXIT_SHORT": 1847
+  },
+  "input_sha256": {
+    "features": "3fad6dbd2fc5d6d9f7045899035e4909cc511ceeeeaa74906cdc8af444e838ec",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "ff87b07d39460ffac41dec652c9a3db40404a7bedd2b04252027b4fbe1f3ddf7"
+  },
+  "original_sha256": {
+    "features": "99fc9360fb702a719981d3192f3e83f8ce8d9b1ddb40ab9f81f44e6b67001d2b",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "bef8da3d01eed25c1bf685fb5cdfab83e7b7ab2e8fbe0a831e603ba5419bab9e"
+  },
+  "comparison_sha256": "88c1f0509d88794f41cdc43f29409676b92bbfe10c5c31e049d7dbe3e4a14bfe",
+  "comparison_audit_sha256": "178a75c9b6e436b0d01b699be0d36754f1f2008846f67cd0621069a0eb9b8436",
+  "training_policy": "EARLIER_MARKET_DATES_ONLY_RETROSPECTIVE_LABELS",
+  "unlabeled_policy": "UNKNOWN_NOT_NEGATIVE",
+  "decision_policy": "DEVELOPMENT_ONLY_NO_TRADING_SIGNALS"
+}

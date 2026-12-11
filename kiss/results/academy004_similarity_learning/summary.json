@@ -1,0 +1,20 @@
+{
+  "experiment": "ACADEMY-004",
+  "research_only": true,
+  "model_trained": true,
+  "training_examples": 23,
+  "excluded": 3,
+  "entry_examples": 12,
+  "exit_examples": 11,
+  "learned_scales": 18,
+  "chronological_diagnostics": 23,
+  "both_scores_available": 17,
+  "unlabeled_policy": "UNKNOWN_NOT_NEGATIVE",
+  "decision_policy": "NO_TRADING_SIGNALS_UNCALIBRATED_DISTANCE",
+  "confidence_calibrated": false,
+  "input_sha256": {
+    "features": "99fc9360fb702a719981d3192f3e83f8ce8d9b1ddb40ab9f81f44e6b67001d2b",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "bef8da3d01eed25c1bf685fb5cdfab83e7b7ab2e8fbe0a831e603ba5419bab9e"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "ACADEMY-008B",
+  "model": "M006",
+  "research_only": true,
+  "input_sha256": {
+    "observations.json": "229392cef60f93e7702dca1ce124bac01c80fe01bd2b6149ea42a2d254a0625f",
+    "summary.json": "445f637534aa82f3dc8375c4ce17fb16ff998149d5aed20f3736e1913ecc9934",
+    "availability.json": "61078f73439478cc698233f09289bcfd831e230ac75003718fbf897ab1ae4cd6",
+    "targets.json": "bdf6d2b36de87e706a8fe6b830b85221c1580a2ffa1f13bffbefd431473371d3",
+    "lessons.json": "443d2cdac046f2cccec623f8487f315ebcfea410ccaa54917daa9ebadf7b733c",
+    "folds.json": "780b19441acf63f526e520e4de7611bb2a0884acbcbe423bd180b8d4aee272e4"
+  },
+  "model_trained": true,
+  "trained_folds": 56,
+  "session_folds": 59,
+  "observations": 1401,
+  "scored": 1345,
+  "decisions": {
+    "UNKNOWN": 448,
+    "BROADER_ESCALATION": 641,
+    "LOCAL_RECOVERY": 312
+  },
+  "calibrated": false,
+  "preprocessing": "TRAIN_ONLY_EPISODE_WEIGHTED_MEDIAN_AND_SCALING; TRAIN_OBSERVED_MISSING_INDICATORS; DROP_ALL_MISSING_COLUMNS",
+  "decision_policy": "NO_TRADING_SIGNALS",
+  "parameters": {
+    "C": 1.0,
+    "min_episodes": 20,
+    "min_per_class": 5,
+    "recovery_threshold": 0.4,
+    "escalation_threshold": 0.6
+  }
+}

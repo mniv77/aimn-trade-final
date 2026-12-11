@@ -1,0 +1,63 @@
+{
+  "experiment": "ACADEMY-005D",
+  "research_only": true,
+  "observations": 9360,
+  "targets": 26,
+  "eligible": 23,
+  "new_features": 46,
+  "warning_states": {
+    "NVDA": {
+      "long": {
+        "INACTIVE": 4147,
+        "WARNING_STARTED": 117,
+        "DETERIORATING": 304,
+        "LOCAL_RECOVERY": 62,
+        "BROADER_ESCALATION": 50
+      },
+      "short": {
+        "INACTIVE": 4207,
+        "WARNING_STARTED": 115,
+        "BROADER_ESCALATION": 68,
+        "DETERIORATING": 245,
+        "LOCAL_RECOVERY": 45
+      }
+    },
+    "AAPL": {
+      "long": {
+        "INACTIVE": 4250,
+        "WARNING_STARTED": 76,
+        "DETERIORATING": 282,
+        "BROADER_ESCALATION": 42,
+        "LOCAL_RECOVERY": 30
+      },
+      "short": {
+        "INACTIVE": 4360,
+        "WARNING_STARTED": 60,
+        "DETERIORATING": 202,
+        "BROADER_ESCALATION": 33,
+        "LOCAL_RECOVERY": 25
+      }
+    }
+  },
+  "historical_prefix_checks": 26,
+  "baseline_feature_parity": true,
+  "engine_sha256": {
+    "aimn_exp40cl1_continuous_market_memory": "893b6dc85eda8a7d498cc2b6dc3af5d567d0329c8c26158833a54ca2a2108f81",
+    "aimn_exp40cl2_structural_memory": "5264d0e8b216b2cfb278e6aa47018f5c646c521c0d17aa81d6dcc3aecc84530e",
+    "aimn_exp40cl3_trajectory_memory": "ed14e6a5bf55b335740158ef7676ca1631f10e76293466a9331d4fec5512a952",
+    "aimn_exp40cl3_trajectory_hierarchy": "7dcef87bc054181b119b9f6b26200a36718100f3d0d08cd0cdebce84e4561988",
+    "aimn_exp40cl3_deterioration_memory": "8cfe0aa289e6d2de7bcd1328a65c1cce72f4982b255b14a929130daf48ff9708"
+  },
+  "input_sha256": {
+    "features": "99fc9360fb702a719981d3192f3e83f8ce8d9b1ddb40ab9f81f44e6b67001d2b",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "bef8da3d01eed25c1bf685fb5cdfab83e7b7ab2e8fbe0a831e603ba5419bab9e"
+  },
+  "source_sha256": {
+    "NVDA": "020dd41d6a023f236d5bd62e38b98dc2e141a3761280c69aec7ec1c58f0d8f50",
+    "AAPL": "2a62ca229d2c93618049bb1619aa9772950f71d09d8f59329f54040ef59d2c7e"
+  },
+  "timestamp_policy": "Naive source coordinates; availability plus five minutes provisional",
+  "unlabeled_policy": "UNKNOWN_NOT_NEGATIVE",
+  "model_trained": false
+}

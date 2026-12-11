@@ -1,0 +1,29 @@
+{
+  "experiment": "ACADEMY-005",
+  "research_only": true,
+  "observations": 9360,
+  "training_examples": 23,
+  "eligible_target_parity": 23,
+  "target_audit": {
+    "UNKNOWN": 6,
+    "NOT_EVALUATED": 3,
+    "AGREES": 8,
+    "DISAGREES": 9
+  },
+  "relative_preferences": {
+    "UNKNOWN": 736,
+    "ENTER_SHORT": 6448,
+    "EXIT_SHORT": 2176
+  },
+  "both_scores_available": 8624,
+  "unlabeled_policy": "UNKNOWN_NOT_NEGATIVE",
+  "training_policy": "EARLIER_MARKET_DATES_ONLY_RETROSPECTIVE_LABELS",
+  "decision_policy": "RELATIVE_SIMILARITY_NOT_TRADING_SIGNAL",
+  "input_sha256": {
+    "features": "99fc9360fb702a719981d3192f3e83f8ce8d9b1ddb40ab9f81f44e6b67001d2b",
+    "targets": "bf10fef53139973e47fd281b0ea94c2f28fcbb3283a06a8b26c3f1cbbf941328",
+    "summary": "bef8da3d01eed25c1bf685fb5cdfab83e7b7ab2e8fbe0a831e603ba5419bab9e"
+  },
+  "model_sha256": "5f00dc0f1c4f8f64bbdf3518ec50c7bb2e24c354191f1381d20274770c6078eb",
+  "diagnostics_sha256": "dc2bf76e9f2642b648f104fb9cc96e6a69511878590a40b52501a136f7ea3797"
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "ACADEMY-003",
+  "research_only": true,
+  "features": 9360,
+  "targets": 26,
+  "outcomes": 26,
+  "review_flags": 3,
+  "unlabeled": 9334,
+  "unlabeled_policy": "UNKNOWN_NOT_NEGATIVE",
+  "timestamp_policy": "Naive source coordinates; availability plus five minutes provisional",
+  "source_sha256": {
+    "NVDA": "020dd41d6a023f236d5bd62e38b98dc2e141a3761280c69aec7ec1c58f0d8f50",
+    "AAPL": "2a62ca229d2c93618049bb1619aa9772950f71d09d8f59329f54040ef59d2c7e"
+  },
+  "lessons_sha256": "5a1c3cd044dac23720f4290dd3dea3178f0646f5d43f24c02673b18cf8eca2be",
+  "model_trained": false
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "ACADEMY-006B",
+  "research_only": true,
+  "input_sha256": {
+    "features.json": "3fad6dbd2fc5d6d9f7045899035e4909cc511ceeeeaa74906cdc8af444e838ec",
+    "episodes.json": "375ebc5210f53d5f1d55c3dd829a28e11f020dd3224455eb1a68f134225a49bd",
+    "summary.json": "e6411f93467e80bc857ee755c0679f01ed4af50d76ccf877b7c23fea10b61147"
+  },
+  "episodes": 368,
+  "resolved_episodes": 355,
+  "recognition_observations": 1401,
+  "resolved_recognition_observations": 1366,
+  "unresolved_recognition_observations": 35,
+  "feature_count": 74,
+  "outcomes": {
+    "BROADER_ESCALATION": 193,
+    "LOCAL_RECOVERY": 162,
+    "UNRESOLVED_SESSION_END": 13
+  },
+  "model_trained": false,
+  "timestamp_policy": "PROVISIONAL_SOURCE_COORDINATES_PLUS_5_MINUTES",
+  "training_policy": "STRICTLY_EARLIER_OUTCOME_AVAILABILITY; EPISODE_GROUPED; NOT_ENFORCED_UNTIL_TRAINER",
+  "decision_policy": "NO_TRADING_SIGNALS"
+}

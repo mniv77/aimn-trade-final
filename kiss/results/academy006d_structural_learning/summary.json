@@ -1,0 +1,30 @@
+{
+  "experiment": "ACADEMY-006D",
+  "model": "M004",
+  "research_only": true,
+  "input_sha256": {
+    "observations.json": "069dceecb8855b9155925bbd82775b4591cd39ac41936bd3385bf828ef9e5bf2",
+    "lessons.json": "443d2cdac046f2cccec623f8487f315ebcfea410ccaa54917daa9ebadf7b733c",
+    "folds.json": "780b19441acf63f526e520e4de7611bb2a0884acbcbe423bd180b8d4aee272e4",
+    "summary.json": "a72abe56ac37dcef035944db9264d44daa04abb48a408b0348a4cf732fcba5f9"
+  },
+  "model_trained": true,
+  "trained_folds": 56,
+  "session_folds": 59,
+  "observations": 1401,
+  "scored": 1345,
+  "decisions": {
+    "UNKNOWN": 395,
+    "BROADER_ESCALATION": 658,
+    "LOCAL_RECOVERY": 348
+  },
+  "calibrated": false,
+  "decision_policy": "NO_TRADING_SIGNALS",
+  "parameters": {
+    "C": 1.0,
+    "min_episodes": 20,
+    "min_per_class": 5,
+    "recovery_threshold": 0.4,
+    "escalation_threshold": 0.6
+  }
+}

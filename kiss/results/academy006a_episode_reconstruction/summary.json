@@ -1,0 +1,37 @@
+{
+  "experiment": "ACADEMY-006A",
+  "research_only": true,
+  "input_sha256": "3fad6dbd2fc5d6d9f7045899035e4909cc511ceeeeaa74906cdc8af444e838ec",
+  "observations": 9360,
+  "episodes": 368,
+  "outcomes": {
+    "BROADER_ESCALATION": 193,
+    "LOCAL_RECOVERY": 162,
+    "UNRESOLVED_SESSION_END": 13
+  },
+  "by_symbol_direction": {
+    "AAPL_LONG": {
+      "BROADER_ESCALATION": 42,
+      "LOCAL_RECOVERY": 30,
+      "UNRESOLVED_SESSION_END": 4
+    },
+    "AAPL_SHORT": {
+      "BROADER_ESCALATION": 33,
+      "LOCAL_RECOVERY": 25,
+      "UNRESOLVED_SESSION_END": 2
+    },
+    "NVDA_LONG": {
+      "LOCAL_RECOVERY": 62,
+      "BROADER_ESCALATION": 50,
+      "UNRESOLVED_SESSION_END": 5
+    },
+    "NVDA_SHORT": {
+      "BROADER_ESCALATION": 68,
+      "LOCAL_RECOVERY": 45,
+      "UNRESOLVED_SESSION_END": 2
+    }
+  },
+  "model_trained": false,
+  "decision_policy": "NO_TRADING_SIGNALS",
+  "episode_policy": "SESSION_LOCAL; TERMINAL_OUTCOMES_NOT_CAUSAL_INPUTS"
+}
