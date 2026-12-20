@@ -207,3 +207,154 @@ NEXT E.9L.7: extend verified E.9K.4B recovery archive with exact sixteenth modul
 ## FINAL E.9L.7B / E.9L.7C RECOVERY ACCEPTANCE — December 19 Pacific / December 20 UTC
 
 User console verified new sixteen-module archive ~/aimn-recovery-archives/AIMn_E005E_51E9L7B_recovery_20261220T020558Z.tar.gz, 6180057 bytes, SHA256 87c62771ea2b20998d6d291040762fead9f2d3d5673b639b6ed69b44c75884f1, matching .sha256 sidecar, mode 0600. 70 payload files, 71 archive members, all 16 GitHub software fingerprints verified, handoff f7e5b4697ecf640e70cd275a595f1e34b24dfb61 and software 979ee856a170b013e0698c098e93ce92ddb30d57 included. Previous archive unchanged. E.9L.7C isolated restoration ~/aimn-recovery-verifications/E9L7C-ufpi6mn4 verified 71 members, 70 physical and 51 logical fingerprints, 16 imports and 14 available module self-tests with Python 3.13.1 and NumPy 1.26.4. Autonomous cold start and 121-day lifecycle reproduced 17472 candles, 21537 educational targets, 9150 position observations, 178 executions, 412 protection decisions, all eight portfolio trade counts/net/PF/drawdown benchmarks, 38053 same-day exclusions, 17472 intraday population checks, zero unresolved positions, no external educational inputs. Runtime 97.683 sec. Original repository import isolation passed; archive and restored files unchanged. This restoration verifies counts and aggregate benchmarks, not fresh full field-level parity (E.9L.4 remains full comparison evidence). No production changes, protected data access, brokers or orders. Existing Python/NumPy required; off-server Windows backup unconfirmed. E.9L development complete. NEXT E.9M separate open and completed-candle events, expected-symbol completeness, then persistent restart, independent practical profitability validation. Preserve all sixteen module pins. Isolated sync remains at 979ee856a170b013e0698c098e93ce92ddb30d57, fetched documentation f7e5b4697ecf640e70cd275a595f1e34b24dfb61; this update advances remote. No further recovery regression required absent material change.
+
+
+## FINAL E.9M SEPARATED EVENT ACCEPTANCE
+
+December 19 Pacific / December 20 UTC, 2026.
+
+E005E.5.1E.9M completed successfully.
+
+Permanent autonomous separated market event architecture
+accepted, installed, and published.
+
+Software:
+- aimn_ai_vision_separated_events.py
+- Version E005E.5.1E.9M.2A
+- Mode SEPARATED_EVENT_RESEARCH_ONLY
+- 14,678 bytes, 651 lines
+- SHA256:
+  09cbdeeb31512f48f1539e4d1ebed1efc5b4d3feb8d21d5d4c9ee85aa2c7e405
+- Git blob:
+  36e529a039d2133341d30db747c39b92c4488d44
+- Published commit:
+  c0220407678d70f28285792f2b60d9422ddf2c4f
+- Parent commit:
+  23da04c876a5222b9809a360ed9de04f87370d08
+
+Candidate preserved at:
+~/aimn-research-candidates/E9M2A-6s0h5km_/aimn_ai_vision_separated_events.py
+
+All sixteen previous permanent modules unchanged.
+All seventeen installed module imports passed.
+
+### E.9M.2A synthetic acceptance
+
+156 independent opening events.
+156 independent completed-candle events.
+156 opening educational population checks.
+Exact education, learning statistics, and execution parity.
+Duplicate events, missing expected symbols, invalid timing,
+invalid OHLC, mismatched opening prices, protected cutoff,
+and incomplete session safeguards passed.
+
+### E.9M.2B.2 full historical acceptance
+
+Both accepted and candidate engines started with empty
+educational populations.
+
+Six historical sources loaded from the verified E9L7B
+recovery archive. No external educational targets.
+
+- Opening events: 17,472
+- Completed-candle events: 17,472
+- Opening isolation checks: 17,472
+- Chronological education days: 121
+- Symbol-sessions: 224
+- Precursor episodes: 665
+- Entry lessons: 4,129
+- Structural targets: 4,129
+- Economic targets: 8,258
+- Deterioration targets: 9,150
+- Total educational targets: 21,537
+- Position curriculum observations: 9,150
+- Selected opportunities: 89
+- Trade executions: 178
+- Protection HOLD decisions: 363
+- Protection EXIT decisions: 49
+- Economic portfolios matched: 8/8
+- Recursive field comparisons: 3,407,037
+- Numeric tolerance: abs 1e-7, rel 1e-9
+- Unresolved positions: 0
+- Pending openings: 0
+- Discrepancies: 0
+- Elapsed seconds: 206.868
+
+Complete educational, learning statistics, execution,
+selection, and protection audit parity passed.
+
+Historical economic benchmarks unchanged:
+
+| Portfolio | X0 Original | P1 Protected |
+|---|---:|---:|
+| AAPL H30 | -1.66094636 | -1.18201433 |
+| AAPL H60 | -4.13271224 | -3.92113629 |
+| NVDA H30 | +4.40578741 | +6.34785202 |
+| NVDA H60 | -5.12864553 | -8.65421042 |
+
+Summed net percentage points, not compounded returns.
+These are developmental results, not independent proof
+of profitability. Only NVDA H30 is positive.
+
+### Architecture and limitations
+
+SeparatedLearning and SeparatedExecutor provide distinct
+opening and completed-candle interfaces.
+
+Opening events receive opening prices only.
+Completed-candle events receive OHLCV and availability time.
+Explicit expected symbol/cohort sessions are required.
+All expected openings precede completions for each interval.
+Symbols are processed alphabetically within each phase.
+All completions precede the next interval's openings.
+
+Regular sessions require 78 completed candles per symbol.
+Combined candle ingestion is disabled in the new module.
+
+Accepted recognition, entry selection, economic protection,
+shadow reservation, execution and educational logic retained.
+
+This remains deterministic historical research.
+Asynchronous live-feed handling, intrabar execution realism,
+persistent restart recovery, and independent economic
+validation remain outstanding.
+
+### Preservation and continuation
+
+E.9M.3A installation passed.
+E.9M.3B.2B GitHub publication passed.
+Independent GitHub connector verified exactly one added
+file, 651 insertions, zero deletions, correct Git blob.
+
+An outer Bash parentheses paste error appeared after
+successful publication. New console verification confirmed
+published commit and clean synchronization workspace.
+Avoid outer Bash parentheses in future console commands.
+
+NEXT:
+1. Publish this appended master handoff update.
+2. Create updated seventeen-module recovery archive.
+3. Verify recovery archive integrity.
+4. E.9N persistent memory and restart recovery.
+5. Independent practical profitability validation.
+
+Do not repeat accepted historical regressions without
+a material software change or specific verification need.
+
+Persistent recovery must preserve active positions,
+pending decisions, event chronology, source memory,
+educational populations and duplicate-event protection.
+Existing streaming generator state requires careful
+reconstruction or explicit serializable state design.
+
+No trading threshold changes.
+No protected prospective data accessed.
+V13.17 remains frozen.
+No production integration.
+No paper orders or live orders.
+No broker connectivity.
+
+Main mission remains practical autonomous profitability
+after transaction costs, not architectural research alone.
+
+Handoff appended UTC: 2026-12-20T05:15:21.023383+00:00
