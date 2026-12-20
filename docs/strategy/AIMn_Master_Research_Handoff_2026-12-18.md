@@ -358,3 +358,190 @@ Main mission remains practical autonomous profitability
 after transaction costs, not architectural research alone.
 
 Handoff appended UTC: 2026-12-20T05:15:21.023383+00:00
+
+
+## FINAL E.9N PERSISTENT INTELLIGENCE ACCEPTANCE
+
+December 20, 2026.
+
+Persistent research intelligence accepted, installed,
+and published as the eighteenth permanent AI Vision module.
+
+Software:
+- aimn_ai_vision_persistent_journal.py
+- Version E005E.5.1E.9N.1E
+- Mode PERSISTENT_JOURNAL_RESEARCH_ONLY
+- 12107 bytes, 558 lines
+- SHA256:
+  1136d9d1df7097f2a8875318fa55b76f81099badc712a3ec7af024736cdbb032
+- Git blob:
+  c5d90d41b363880de98a183237ca2efc609a2d56
+- Published commit:
+  91663c5a79a8b321ceac4a3a4a47615bb6968f50
+- Parent:
+  9de82aac4b38812f8b4b4b56c3ca38b7eed43bb4
+
+All seventeen previous permanent modules unchanged.
+All eighteen module compilation and import checks passed.
+Independent GitHub verification passed.
+
+### E.9M recovery preservation completed
+
+Archive:
+~/aimn-recovery-archives/AIMn_E005E_51E9M3C_recovery_20261220T061839Z.tar.gz
+
+SHA256:
+b5e5123618031bff9cc2a595cac91320d191cfb705d2ca69de66b8b7ff6f6d1d
+
+6184040 bytes, 72 archive members, 71 payload files.
+Restoration E9M3C1-km_7jl_z passed.
+71 physical and 38 logical fingerprints verified.
+All seventeen module imports passed.
+
+### E.9N architecture
+
+SQLite transactional event journal.
+Canonical JSON event identities and SHA256 hash chain.
+Opening and completed-candle events remain separated.
+Session BEGIN and FINISH events persisted.
+Duplicate identical event retransmission is idempotent.
+Conflicting duplicate events rejected.
+Transactional persistent head and event commit are atomic.
+Recovery reconstructs autonomous state through event replay.
+
+### Synthetic verification
+
+E.9N.1C: four abrupt process termination tests passed.
+E.9N.1D: identified missing-tail and missing-history risks.
+E.9N.1E: transactional head safeguards added.
+E.9N.1F: eleven corruption scenarios rejected.
+Both previous completeness vulnerabilities corrected.
+E.9N.1G: six further abrupt termination tests passed.
+Before-head and after-head precommit rollback verified.
+Postcommit recovery and duplicate retransmission verified.
+Uninterrupted reference state parity passed.
+
+### E.9N.2B historical recovery
+
+June-August historical cohort:
+- Calendar sessions: 60
+- Symbol-sessions: 120
+- Candles: 9360
+- Journal events: 18840
+- Simulated executions: 58
+- Recursive comparisons: 8874969
+- Discrepancies: 0
+
+Six successful recovery boundaries:
+- Pending opening: 0.006 seconds
+- Educated session: 0.237 seconds
+- Pending entry: 3.434 seconds
+- Active position: 3.535 seconds
+- Pending exit: 3.548 seconds
+- Final session: 31.989 seconds
+
+Accepted journal:
+~/aimn-research-candidates/E9N2B-6cuklhji/historical.sqlite3
+
+SHA256:
+aeb5313c150fc33498ab55a2bb1755bd2cf21ce9adf7a928580ca86031653a14
+
+### E.9N.2C.2 complete historical recovery
+
+Historical coverage June 4 through November 25, 2026.
+Extended a verified copy of the accepted 60-day journal.
+
+- Calendar sessions: 121
+- Symbol-sessions: 224
+- Candles: 17472
+- Opening events: 17472
+- Completed-candle events: 17472
+- Committed journal events: 35186
+- Structural targets: 4129
+- Economic targets: 8258
+- Deterioration targets: 9150
+- Total educational targets: 21537
+- Position observations: 9150
+- Selected opportunities: 89
+- Simulated executions: 178
+- Economic benchmarks matched: 8/8
+- Recursive comparisons: 5289346
+- Discrepancies: 0
+- Unresolved positions: 0
+- Full recovery: 112.067 seconds
+- Total experiment runtime: 706.815 seconds
+
+Combined E9N historical comparisons: 14164315.
+Previous historical journal unchanged.
+
+Complete accepted journal:
+~/aimn-research-candidates/E9N2C2-2946ixvw/complete_history.sqlite3
+
+Bytes: 15294464
+
+SHA256:
+e2c43c1c2dcbdec9503e2f38ad53de6d4dcd1ea00817984caac02a21b964ce15
+
+Journal head:
+5a759ec06e30be954646a81e4f6d125b114dba4549d806733ccc6ac197799686
+
+### E.9N.2D external checkpoint
+
+Checkpoint:
+~/aimn-research-candidates/E9N2D-wkpk7bp_/accepted_checkpoint.json
+
+SHA256:
+3f246b4ca790e85aea985712d54e696de153f251d1dd4e1ad2fb37db0b09c4a2
+
+Historical ancestry verified.
+Complete 35186-event database accepted.
+Older internally valid 18840-event database rejected.
+Rollback difference: 16346 events.
+Both accepted databases unchanged.
+
+### Economic benchmarks retained
+
+| Portfolio | X0 Original | P1 Protected |
+|---|---:|---:|
+| AAPL H30 | -1.66094636 | -1.18201433 |
+| AAPL H60 | -4.13271224 | -3.92113629 |
+| NVDA H30 | +4.40578741 | +6.34785202 |
+| NVDA H60 | -5.12864553 | -8.65421042 |
+
+Summed net percentage points after modeled costs.
+NVDA H30 improved approximately 44.1 percent.
+Only NVDA H30 is historically profitable.
+Independent profitability remains unproven.
+
+### Remaining limitations
+
+Checkpoint verification is external to the journal.
+Automatic startup checkpoint enforcement outstanding.
+Same-server checkpoint cannot prevent simultaneous rollback.
+Off-server backup remains unconfirmed.
+Hardware failure recovery not established.
+Recovery time grows with accumulated history.
+Software fingerprints are verified externally.
+No live-feed or broker reliability validation yet.
+
+### Preservation and next direction
+
+Publish this append-only master handoff update.
+Create and verify eighteen-module recovery archive.
+Include complete historical journal and checkpoint.
+Retain previous recovery archives unchanged.
+
+Then return primary attention to practical profitability.
+Prepare frozen independent validation protocol.
+Do not tune using protected prospective cohorts.
+Do not repeat accepted regressions without material cause.
+
+Development cutoff remains 2026-11-30 exclusive.
+Protected prospective datasets remain untouched.
+V13.17 remains frozen.
+No threshold changes.
+No production integration.
+No broker connectivity.
+No paper orders or live orders.
+
+Handoff appended UTC: 2026-12-20T20:57:12.514976+00:00\n
