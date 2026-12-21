@@ -1,0 +1,152 @@
+{
+  "additional_cost_stress_pct": [
+    0.05,
+    0.1
+  ],
+  "base_cost_pct": 0.25,
+  "broker_connectivity": false,
+  "checkpoint_sha256": "3f246b4ca790e85aea985712d54e696de153f251d1dd4e1ad2fb37db0b09c4a2",
+  "created_utc": "2026-12-20T21:07:39.491265+00:00",
+  "development_cutoff_exclusive": "2026-11-30",
+  "economic_acceptance": {
+    "extra_cost_005_net_pp_positive": true,
+    "extra_cost_010_net_pp_positive": true,
+    "maximum_drawdown_pp": 5.0,
+    "minimum_pooled_primary_trades": 30,
+    "minimum_profit_factor": 1.3,
+    "net_pp_strictly_positive": true,
+    "paired_p1_minus_x0_net_pp_positive": true
+  },
+  "evaluation_rules": {
+    "cohort_gap_policy": "Must be finalized before unsealing",
+    "economic_criteria_failure": "NOT_QUALIFIED",
+    "learning": "Frozen chronological autonomous learning",
+    "market_feed_policy": "Must be finalized before unsealing",
+    "minimum_trade_failure": "INSUFFICIENT_EVIDENCE",
+    "missing_expected_sessions": "Fail closed",
+    "operational_failure": "INVALID_EVALUATION",
+    "partial_cohort_result_inspection": false,
+    "primary_endpoint": "Pooled NVDA H30 P1 net pp",
+    "protected_data_for_development": false,
+    "report_all_completed_cohorts": true,
+    "report_each_cohort_separately": true,
+    "report_pooled_primary_portfolio": true,
+    "retrospective_portfolio_selection": false,
+    "retrospective_trade_exclusion": false,
+    "returns": "Summed net percentage points",
+    "same_day_learning": false,
+    "shortened_sessions": "Predeclare exclusions before unsealing",
+    "synthetic_replacement_candles": false,
+    "threshold_changes": false,
+    "training_availability": "Earlier completed sessions only"
+  },
+  "experiment": "E005E.5.1E.10.1",
+  "handoff_commit": "0a821cd32aa166a31036283734dd853b9f7d9a4e",
+  "historical_educational_targets": 21537,
+  "historical_journal_events": 35186,
+  "historical_journal_sha256": "e2c43c1c2dcbdec9503e2f38ad53de6d4dcd1ea00817984caac02a21b964ce15",
+  "historical_position_observations": 9150,
+  "limitations": [
+    "Historical results are developmental evidence",
+    "Existing permanent software rejects protected dates",
+    "Separate evaluation-only candidate required",
+    "Session calendar and feed policy require finalization",
+    "Checkpoint verification remains external",
+    "Thirty trades is only a preliminary evidence minimum",
+    "No authorization for real or paper broker orders"
+  ],
+  "live_orders": false,
+  "market_timeframe_minutes": 5,
+  "objective": "Independent practical profitability",
+  "operational_acceptance": {
+    "maximum_chronology_violations": 0,
+    "maximum_duplicate_executions": 0,
+    "maximum_future_information_violations": 0,
+    "maximum_unresolved_positions": 0
+  },
+  "paper_orders": false,
+  "permanent_module_count": 18,
+  "permanent_module_sha256": {
+    "aimn_ai_vision_autonomous_executor.py": "e44dc410f6e4d57c01c507ecac71b7acd9a5a98727d31e3e8411e6d4cd30aad5",
+    "aimn_ai_vision_autonomous_learning.py": "35ce0b8e3e781c9873f2353f7f5b5c60606018aa211d276ed579ec3b482af36e",
+    "aimn_ai_vision_education.py": "aacebcb5abf5c60227b653b549290242d4d804f226ddbc2b331e7207a5d9583d",
+    "aimn_ai_vision_engine.py": "a99c34da2df307343b64c4462a27ae69db0fb1bbfb7c9a9d3f7cadcd04e1fe3d",
+    "aimn_ai_vision_entry.py": "4686d00e5e502327c13ff488b3d9ee05f1f7861ef9d6dcc52f305cf07af1921e",
+    "aimn_ai_vision_execution.py": "22a75f20dca9f43e89304f27cc9f93167cccc973a12c545a2325ebba821c75c1",
+    "aimn_ai_vision_incremental.py": "c80c872bcebe096bea83181d4f27d9c56728d30cb82668f004ef4e41b93387d5",
+    "aimn_ai_vision_incremental_entry.py": "1de5acaeeaa0cc8c5ffb20d959d547adfe02427427a864e87d44cb60384371d7",
+    "aimn_ai_vision_incremental_market.py": "02313c68ec9649a1a6370b3c12ad4a174c69b46910ba135b1e8ef237d4ecf3ac",
+    "aimn_ai_vision_incremental_selection.py": "0ec5c65fcf1e875025c36459f9c2fa9f0184a019b00dd8b81e67b0e5dacf01a5",
+    "aimn_ai_vision_market.py": "9018326ec0c4fb54784252ec96c352aa5892d63ca8a50daf9393bfa030339499",
+    "aimn_ai_vision_orchestrator.py": "4104129bac47acc23ad4d29f375724359a206911eb213bcc3913e1c12fc866fb",
+    "aimn_ai_vision_persistent_journal.py": "1136d9d1df7097f2a8875318fa55b76f81099badc712a3ec7af024736cdbb032",
+    "aimn_ai_vision_position.py": "4b0c2228adc9aa537f3cba815d05b3f161c93ab93a0fffcb899193ed6453d3c6",
+    "aimn_ai_vision_protection.py": "9ce86b0c1c9500555f2e54c8f5e21e7abf51bd58b565432657603a5b94eb5506",
+    "aimn_ai_vision_separated_events.py": "09cbdeeb31512f48f1539e4d1ebed1efc5b4d3feb8d21d5d4c9ee85aa2c7e405",
+    "aimn_ai_vision_streaming.py": "70554b6be0dd31dfb085864a7d8407c219d51ef8f34865c22f616bd400b5f10e",
+    "aimn_ai_vision_streaming_market.py": "e5b10ea323bd0e919ed32f3c0a67910a721021b4c052ca98111f5bcf0426283f"
+  },
+  "primary_portfolio": {
+    "direction": "SHORT",
+    "policy": "P1_NEVER_PROFITABLE",
+    "symbol": "NVDA",
+    "terminal_minutes": 30
+  },
+  "production_modifications": false,
+  "protected_cohorts": [
+    {
+      "first_day": "2026-11-30",
+      "last_day": "2026-12-29",
+      "name": "AM3_AP"
+    },
+    {
+      "first_day": "2027-01-04",
+      "last_day": "2027-02-01",
+      "name": "DUU"
+    },
+    {
+      "first_day": "2027-02-02",
+      "last_day": "2027-03-02",
+      "name": "CL5"
+    }
+  ],
+  "protected_data_accessed": false,
+  "protective_stop_pct": 1.5,
+  "recovery_archive_sha256": "42fb696064484446825afd3d737a3441b14769eb970fcd5f8aa8ea35fa2ab751",
+  "reference_policy": "X0_ORIGINAL",
+  "required_reports": [
+    "all_trade_executions",
+    "entry_and_exit_timing",
+    "net_profit_after_cost",
+    "profit_factor",
+    "maximum_drawdown",
+    "win_loss_breakeven_counts",
+    "paired_original_protected_results",
+    "protective_stop_events",
+    "early_exit_events",
+    "additional_cost_stress_results",
+    "educational_population_growth",
+    "source_data_completeness",
+    "chronological_integrity",
+    "profit_concentration"
+  ],
+  "research_only": true,
+  "secondary_portfolios": [
+    [
+      "NVDA",
+      60
+    ],
+    [
+      "AAPL",
+      30
+    ],
+    [
+      "AAPL",
+      60
+    ]
+  ],
+  "secondary_portfolios_require_available_data": true,
+  "software_commit": "91663c5a79a8b321ceac4a3a4a47615bb6968f50",
+  "status": "FROZEN_PROTOCOL_CANDIDATE",
+  "v13_17_frozen": true
+}
