@@ -545,3 +545,406 @@ No broker connectivity.
 No paper orders or live orders.
 
 Handoff appended UTC: 2026-12-20T20:57:12.514976+00:00\n
+
+---
+
+# E005E.5.1E.10 — Frozen Independent Evaluation
+
+## Research continuation and objective
+
+This is a continuation of the AIMn Auto Trading
+and AI Vision research program led by Meir Niv.
+It is not a new trading project.
+
+The ultimate objective is an educated autonomous
+AI Vision capable of recognizing meaningful
+market transitions, entering and exiting trades
+appropriately, protecting against economic
+deterioration, and demonstrating practical
+profitability without continuous human intervention.
+
+Historical research profitability is not proof
+of independent profitability.
+
+No live brokerage orders are authorized.
+
+## Accepted historical intelligence
+
+Historical journal events: 35,186.
+Completed calendar sessions: 121.
+Historical candles: 17,472.
+Historical selected opportunities: 89.
+Historical economic executions: 178.
+Unresolved positions: zero.
+
+Educational population:
+- Structural: 4,129.
+- Economic: 8,258.
+- Position: 9,150.
+- Deterioration observations: 9,150.
+
+Historical journal head:
+
+5a759ec06e30be954646a81e4f6d125b114dba4549d806733ccc6ac197799686
+
+Historical database SHA256:
+
+e2c43c1c2dcbdec9503e2f38ad53de6d4dcd1ea00817984caac02a21b964ce15
+
+Accepted historical checkpoint SHA256:
+
+3f246b4ca790e85aea985712d54e696de153f251d1dd4e1ad2fb37db0b09c4a2
+
+Historical development cutoff: November 30, 2026.
+
+All protected prospective dates remain excluded
+from development and strategy optimization.
+
+## Historical economic evidence
+
+Primary historical examination:
+NVDA SHORT H30, protected policy P1.
+
+Historical trades: 22.
+Original X0 net: +4.40578741 percentage points.
+Protected P1 net: +6.34785202 percentage points.
+Protected profit factor: 2.40396963.
+Protected maximum drawdown: 2.00533443 points.
+
+Additional cost stress:
+- Extra 0.05% per trade: +5.24785202 points.
+- Extra 0.10% per trade: +4.14785202 points.
+
+These are historical research results.
+They are not independent validation.
+
+## Frozen independent examination
+
+Primary portfolio: NVDA SHORT H30 P1.
+Reference portfolio: NVDA SHORT H30 X0.
+Secondary portfolios: NVDA H60 and AAPL H30/H60.
+
+Market feed: Alpaca IEX.
+Timeframe: five minutes.
+Adjustment: raw.
+Symbols: AAPL and NVDA.
+Regular complete sessions only.
+78 candles per symbol per session.
+
+Modeled base cost: 0.25% per trade.
+Adverse protective stop: 1.5%.
+
+Frozen pooled primary economic gates include:
+
+- At least 30 primary trades.
+- Positive net economic return.
+- Profit factor at least 1.30.
+- Maximum drawdown no greater than 5 points.
+- Positive P1 improvement over X0.
+- Positive return under both additional cost stresses.
+- No unresolved, duplicate, chronology or
+  future-information violations.
+
+Insufficient sample size is not success.
+Passing the gates does not guarantee future returns
+or automatically authorize brokerage operations.
+
+No retrospective portfolio selection.
+No threshold tuning on protected data.
+No partial result driven strategy changes.
+Education uses only earlier completed sessions.
+
+## Protected examination cohorts
+
+AM3_AP:
+November 30 through December 29, 2026.
+Earliest calendar eligibility:
+December 30, 2026, 00:00 Eastern.
+
+DUU:
+January 4 through February 1, 2027.
+Earliest calendar eligibility:
+February 2, 2027, 00:00 Eastern.
+
+CL5:
+February 2 through March 2, 2027.
+Earliest calendar eligibility:
+March 3, 2027, 00:00 Eastern.
+
+Each cohort contains 20 frozen complete sessions,
+3,120 candles and 6,280 additional journal events.
+
+Expected journal sequence:
+- Historical: 35,186.
+- AM3_AP complete: 41,466.
+- DUU complete: 47,746.
+- CL5 complete: 54,026.
+
+Total independent candles: 9,360.
+
+Excluded holidays and shortened sessions are
+defined by the frozen calendar policy.
+
+Calendar eligibility is NOT automatic authorization.
+
+## Accepted software milestones
+
+E10.1:
+Frozen independent economic validation protocol.
+
+E10.2:
+Sealed isolated evaluation software and
+historical compatibility verification.
+
+E10.3A:
+Frozen calendar and data acquisition policy.
+
+E10.3B-F:
+Synthetic evaluation integration, exact data
+intake, independent economic accounting and
+historical intelligence continuation.
+
+E10.3G:
+Calendar completion gate, acquisition provenance,
+restricted authenticated HTTPS transport,
+exact response reconstruction and atomic evidence
+publication.
+
+E10.3H:
+Exact historical journal prefix preservation and
+complete cohort checkpoint verification.
+
+E10.3I.1-I.3:
+Integrated software package, exact evidence-to-
+journal binding, historical preflight and
+sequential synthetic checkpoint authorization.
+
+E10.3I.4A:
+Complete eight-stage synthetic orchestration.
+40 simulated response pages.
+3,120 verified artificial candles.
+6,280 additional journal events.
+Exact previous regression head parity.
+178 historical executions excluded.
+
+E10.3I.4B:
+Separate controlled response-processing and
+sealed actual acquisition candidates.
+
+E10.3I.4C:
+Sealed actual evaluation candidate.
+Four safety rejection tests passed.
+
+E10.3I.5A:
+Temporary scoped runtime date authorization.
+60/60 default protected dates rejected.
+20/20 first-cohort dates authorized under
+simulated completion clock only.
+40/40 subsequent dates remained sealed.
+Scope restored after normal and interrupted exit.
+
+E10.3I.5B:
+Positive acquisition and evaluation launcher
+paths demonstrated using simulated responses
+and simulated clock.
+Six safety rejection tests passed.
+Exact previous synthetic journal head reproduced.
+Actual release remained disabled.
+
+E10.3I.6A:
+Clean sealed release preserved.
+104 payload files plus release manifest.
+57 runtime files.
+47 sealed preflight files.
+No simulation outputs, databases or credentials.
+
+E10.3I.6B:
+Recovery archive created and independently restored.
+108/108 physical fingerprints passed.
+Historical journal sequence 35,186 restored.
+Previous recovery archive unchanged.
+
+E10.3I.7:
+GitHub publication preservation.
+Exposed classic token revoked.
+Existing RSA SSH authentication verified.
+Repository remains public by explicit owner choice.
+
+E10.3I.7E.1:
+105 release files published.
+39,716 inserted lines.
+105/105 committed fingerprints passed.
+Ten known whitespace warnings accepted without
+changing the verified original file contents.
+Zero unexpected formatting warnings.
+
+## GitHub preservation
+
+Repository:
+https://github.com/mniv77/aimn-trade-final
+
+Branch:
+kiss-transition-detector-v5-6-6-final
+
+Published release commit:
+
+8c24ad3bfe41fbb2a3105957da87ecc3ed007a35
+
+Parent commit:
+
+0a821cd32aa166a31036283734dd853b9f7d9a4e
+
+Release path:
+
+research/independent_evaluation/E005E_51E103
+
+Clean release manifest SHA256:
+
+bee888934aadcd73916d95bdb655162d15f3b9ab764810e3e4bf21f29fbac2aa
+
+Launcher manifest SHA256:
+
+9dcc774501636652be1410c3700f7d344820f382daa8ae8f06db3bf4245a82fc
+
+Launcher SHA256:
+
+64f387c6e4142c499050a4d2020c1eccac381547112dbede06be8ac84f6e7322
+
+Frozen protocol SHA256:
+
+c88368721cddcb87f503c8cd663d97a16b78b7c806779c13756f0121b7575581
+
+Frozen calendar policy SHA256:
+
+118e54fed03ac5edd682776f73b9a5d64fb2ed04a08c7ad01a946b9053bf50f5
+
+Original permanent modules: 18 unchanged.
+
+Independent GitHub comparison confirmed
+105 additions, no existing files modified,
+and no existing files removed.
+
+## PythonAnywhere recovery locations
+
+Clean release:
+
+~/aimn-research-candidates/E103I6A-g0zpnsr9
+
+Recovery archive:
+
+~/aimn-recovery-archives/AIMn_E005E_51E103I6B_recovery_20261221T010812Z.tar.gz
+
+Archive SHA256:
+
+52b2a1a0a59bb60fcb15614979c59b4e6bda2d87be25e8b172ecb01f1d9a7b65
+
+Archive size: 3,062,025 bytes.
+
+Recovery manifest SHA256:
+
+28d28ea11ea15032b2d9c1fc4bcbf640339819fe0ba2d066718d0640a5e9cb14
+
+Independent restoration:
+
+~/aimn-recovery-verifications/E103I6B-bsv5tjfl
+
+Previous comprehensive recovery archive:
+
+~/aimn-recovery-archives/AIMn_E005E_51E9N3E_recovery_20261220T210119Z.tar.gz
+
+Previous archive SHA256:
+
+42fb696064484446825afd3d737a3441b14769eb970fcd5f8aa8ea35fa2ab751
+
+Both archives must be preserved.
+Independent off-server backup remains unverified.
+
+## Mandatory operational restrictions
+
+Actual release enabled: NO.
+Actual acquisition enabled: NO.
+Actual execution enabled: NO.
+Actual subsequent-cohort support: incomplete.
+Protected runtime dates authorized by default: zero.
+
+The first-cohort launcher has passed positive
+simulated integration, but has not executed
+an actual independent market examination.
+
+The simulation used the actual-runner code
+paths with mock transport and simulated time.
+Its outputs remain synthetic regardless of
+internal metadata and must never be accepted
+as actual independent evidence.
+
+Actual provider authentication has not yet
+been demonstrated.
+
+Authenticated HTTPS and reproducible response
+fingerprints establish process provenance,
+not independently signed provider authenticity.
+
+External acquisition and checkpoint fingerprints
+must be retained outside the mutable examination
+workspace.
+
+No live or paper brokerage orders are authorized.
+
+## Next operational priorities
+
+1. Preserve this updated master handoff.
+
+2. Verify independent off-server recovery copies.
+
+3. Complete the trusted release activation
+   mechanism and verify fingerprints before
+   importing executable runtime software.
+
+4. Verify read-only Alpaca authentication using
+   permitted historical data only.
+   Do not inspect protected prospective data.
+
+5. Complete actual sequential support for
+   DUU and CL5, including externally anchored
+   checkpoint ancestry and exact evidence binding.
+
+6. Prevent premature disclosure of protected
+   economic results and preserve frozen criteria.
+
+7. After the first cohort has completed, use
+   authorized acquisition and evaluation only
+   under the accepted frozen protocol.
+
+8. Complete all independent cohorts and evaluate
+   the pooled economic qualification criteria.
+
+9. Consider separately controlled operational
+   paper simulation only after examination.
+
+Do not introduce additional trading strategy
+optimization into the protected evaluation.
+
+## Collaboration instructions
+
+Continue with Meir using one controlled
+PythonAnywhere Bash execution at a time.
+
+Provide complete copyable commands.
+Examine actual output before advancing.
+
+Never print tokens, passwords, private SSH keys
+or credential-bearing remote URLs.
+
+Use the isolated GitHub preservation workspace:
+
+~/aimn-research-sync-20261211
+
+Use verified SSH authentication.
+Never force push or indiscriminately stage files.
+Preserve unrelated modifications in the
+original PythonAnywhere working directory.
+
+The overall research objective remains
+practical, autonomous economic profitability,
+not endless infrastructure development.
+
