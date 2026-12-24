@@ -1,0 +1,21 @@
+{
+  "actual_acquisition_enabled": false,
+  "actual_entry_enabled": false,
+  "actual_execution_enabled": false,
+  "actual_receipt_recovery_enabled": false,
+  "actual_release_enabled": false,
+  "actual_reporting_enabled": false,
+  "authorized_protected_dates": [],
+  "experiment": "E005E.5.1E.10.7I.2B",
+  "operational_phase_rejections": 4,
+  "orders": false,
+  "release_manifest_sha256": "9e4cdc68bd06aeb4e1357176c5b135fc698dad1b0a39a7dec35f0ff96b69ebf4",
+  "research_only": true,
+  "runtime_manifest_sha256": "947b8e325f2e14c685507e4a4b90e714489dcb82e02528163b700d2fb5e836e3",
+  "status": "VERIFICATION_ONLY_CANDIDATE",
+  "trusted_module_sha256": {
+    "aimn_trusted_entry.py": "ae1e974636bf9a172656ed076a1e0239397371dc92ce2969193eed236aeb9813",
+    "aimn_verified_launcher_entry.py": "c785f9e20fd0d715756305e1135a615a68922a9f7bf7bac9972ec94e564cd3da"
+  },
+  "verified_release_files": 121
+}

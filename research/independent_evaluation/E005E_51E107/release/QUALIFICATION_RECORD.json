@@ -1,0 +1,75 @@
+{
+  "actual_release_enabled": false,
+  "completed_simulation_cohorts": [
+    "AM3_AP",
+    "DUU",
+    "CL5"
+  ],
+  "economic_figures_included": false,
+  "experiment": "E005E.5.1E.10.7I.1D",
+  "final_simulation_journal_events": 54026,
+  "historical_executions_excluded": 178,
+  "historical_journal_events": 35186,
+  "limitations": [
+    "Simulation results are not actual evidence.",
+    "Artificial clock and transport used.",
+    "AM3_AP checkpoint independently verified after clock correction.",
+    "Final publication qualified through simulation-only adapter.",
+    "Actual provider acquisition not qualified by these tests.",
+    "No actual economic qualification established."
+  ],
+  "orders": false,
+  "qualification_records": [
+    {
+      "qualification": "FOUR_PHASE_ROUTING",
+      "simulation_only": true,
+      "source_directory": "E107H8C3-SIMULATION-q7d5j2yk",
+      "source_filename": "SIMULATION_RESULT_MANIFEST.json",
+      "source_sha256": "8373d6443806a3006570452f4ec72bc09a9fb786e01248d087e02f7f22e95389"
+    },
+    {
+      "qualification": "ACQUISITION_AND_RECEIPT",
+      "simulation_only": true,
+      "source_directory": "E107H8D2-SIMULATION-mq3sekvu",
+      "source_filename": "SIMULATION_RESULT.json",
+      "source_sha256": "57ea7f3782fe56338423fb42a869e9a560c6d881efd0bbf0c2f62e7783129108"
+    },
+    {
+      "qualification": "AM3_AP_CHECKPOINT",
+      "simulation_only": true,
+      "source_directory": "E107H8D3-SIMULATION-fo46ifmm",
+      "source_filename": "CORRECTED_SIMULATION_RESULT.json",
+      "source_sha256": "4522665905ffd16a3a07bc7f94c7027499b7dcd18d2acb30ecb201714e359201"
+    },
+    {
+      "qualification": "DUU_CONTINUATION",
+      "simulation_only": true,
+      "source_directory": "E107H8D4-SIMULATION-2wu965sx",
+      "source_filename": "SIMULATION_RESULT.json",
+      "source_sha256": "81d6a7c844165330adb01c0fc3667957b37c5e8216a9a53c67a9f21a19d4d384"
+    },
+    {
+      "qualification": "CL5_CONTINUATION",
+      "simulation_only": true,
+      "source_directory": "E107H8D5-SIMULATION-1gkise1y",
+      "source_filename": "SIMULATION_RESULT.json",
+      "source_sha256": "eb4a3fb3d59dcc1c7f91209a260df52cbb4009875bf0882a22324d18015143a0"
+    },
+    {
+      "qualification": "FINAL_REPORTING",
+      "simulation_only": true,
+      "source_directory": "E107H8D6-SIMULATION-05hkjh48",
+      "source_filename": "SIMULATION_RESULT.json",
+      "source_sha256": "c8a269e0581c082ba23420340d34781291417a3741bbd74b03320d79795998a3"
+    }
+  ],
+  "qualification_type": "SYNTHETIC_ONLY",
+  "qualified_journal_sequences": [
+    41466,
+    47746,
+    54026
+  ],
+  "research_only": true,
+  "runtime_manifest_sha256": "947b8e325f2e14c685507e4a4b90e714489dcb82e02528163b700d2fb5e836e3",
+  "simulation_runtime_manifest_sha256": "3a353b89c5b9772e22a662aeadf7868a11e949e12bc3affa27788679dd0004af"
+}

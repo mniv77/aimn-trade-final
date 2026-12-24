@@ -1,0 +1,40 @@
+{
+  "actual_acquisition_enabled": false,
+  "actual_entry_enabled": false,
+  "actual_execution_enabled": false,
+  "actual_receipt_recovery_enabled": false,
+  "actual_release_enabled": false,
+  "actual_reporting_enabled": false,
+  "authorized_protected_dates": [],
+  "experiment": "E005E.5.1E.10.7I.2C",
+  "limitations": [
+    "Verification-only entry.",
+    "Actual operational entry not authorized.",
+    "No protection against a hostile same-UID process.",
+    "Python network blocking is not OS isolation."
+  ],
+  "orders": false,
+  "passed_rejections": [
+    "Modified runtime",
+    "Modified release manifest",
+    "Unexpected executable",
+    "Symbolic file substitution",
+    "Hard-linked file",
+    "Permissive file permissions",
+    "Permissive runtime directory",
+    "Modified trusted entry source",
+    "Unsafe snapshot destination",
+    "Unauthorized ACQUIRE",
+    "Unauthorized RECEIPT",
+    "Unauthorized EVALUATE",
+    "Unauthorized REPORT"
+  ],
+  "release_manifest_sha256": "9e4cdc68bd06aeb4e1357176c5b135fc698dad1b0a39a7dec35f0ff96b69ebf4",
+  "research_only": true,
+  "security_rejections": 13,
+  "status": "TRUSTED_VERIFICATION_ONLY_QUALIFIED",
+  "trusted_candidate_manifest_sha256": "b1066967bebfcb035b81cb9560bbdfa483aeecd75625f33dd71c4c42847b5c27",
+  "trusted_entry_sha256": "ae1e974636bf9a172656ed076a1e0239397371dc92ce2969193eed236aeb9813",
+  "verified_launcher_entry_sha256": "c785f9e20fd0d715756305e1135a615a68922a9f7bf7bac9972ec94e564cd3da",
+  "verified_release_files": 121
+}
