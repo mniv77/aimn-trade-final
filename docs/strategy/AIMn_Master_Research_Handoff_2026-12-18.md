@@ -1365,3 +1365,127 @@ Trading logic changes: NONE.
 Orders: NONE.
 
 End of E005E.5.1E.10.7 sequential preservation record.
+
+
+---
+
+## E005E.5.1E.10.8 — Recovery and Storage Preservation
+
+### Off-server recovery verification
+
+All four designated recovery archives were transferred to
+the operator's Windows computer using binary-safe transfer
+copies.
+
+The operator independently verified SHA256 fingerprints
+using Windows CertUtil. All four downloaded archives and
+their copies in the dedicated AIMn-Recovery directory
+matched the original server archive fingerprints.
+
+Verified archives:
+
+- `AIMn_E005E_51E9N3E_recovery_20261220T210119Z.tar.gz`
+  SHA256: `42fb696064484446825afd3d737a3441b14769eb970fcd5f8aa8ea35fa2ab751`
+- `AIMn_E005E_51E103I6B_recovery_20261221T010812Z.tar.gz`
+  SHA256: `52b2a1a0a59bb60fcb15614979c59b4e6bda2d87be25e8b172ecb01f1d9a7b65`
+- `AIMn_E005E_51E106F6B_recovery_20261221T193519Z.tar.gz`
+  SHA256: `e45465a3070ee91ebf1a4161b53a511b3d9787c661ac9ceb7eaa1b88f2026393`
+- `AIMn_E005E_51E107I3_1_recovery_20261224T041816Z.tar.gz`
+  SHA256: `24028819289e7fac8e557ecb3875e6ce5d653b566863b23d1f7b839f520133fa`
+
+The Windows verification established byte-for-byte archive
+integrity. It did not constitute a separate Windows
+restoration test.
+
+The earlier browser-decompressed download was identified
+through exact decompressed byte size and SHA256 parity.
+
+All four original server recovery archives remain unchanged.
+The original frozen recovery manifests remain unchanged.
+
+### Controlled storage preservation
+
+E.10.8A.5 removed four verified temporary transfer copies,
+recovering 12,540,212 bytes.
+
+E.10.8B.3 identified 25 simulation database copies belonging
+to three exact SHA256 duplicate groups.
+
+E.10.8B.4 established a fingerprint-bound restoration plan.
+
+E.10.8B.5 removed exactly 19 redundant simulation database
+copies while preserving two complete reference database
+sets covering AM3_AP, DUU and CL5.
+
+Database cleanup recovered 374,943,744 bytes.
+
+Total verified cleanup: 387,483,956 bytes
+(approximately 369.53 MiB).
+
+Research candidate storage decreased from approximately
+907 MiB to 549 MiB.
+
+Measured home directory storage decreased from 4.2 GiB
+to 3.9 GiB. These are rounded filesystem measurements,
+not an independent hosting quota measurement.
+
+Restoration manifest SHA256:
+
+`5fd3a640efe22238b6f39dafcdc7f6bbad0dee639ea35a36c4e35ab34c2e352a`
+
+Cleanup result SHA256:
+
+`37e3086d9e5938040aee429f9f56f86f8f31ac02631c257d93d0c2823d15fc47`
+
+Local restoration records are preserved in
+`E108B4-7ed01f7t`.
+
+Previously removed database paths must be restored from
+a fingerprint-verified retained source before dependent
+historical simulation workspaces can be reused.
+
+The two retained synthetic reference sets remain on the
+server. They are not represented as independently verified
+off-server simulation backups.
+
+### Final post-cleanup preservation audit
+
+E.10.8B.7 passed:
+
+- Retained simulation databases: 6/6.
+- Exact duplicate removals: 19/19.
+- Historical intelligence database unchanged.
+- Accepted historical checkpoint unchanged.
+- Original recovery archives: 4/4.
+- Sealed release manifest unchanged.
+- Trusted entry components: 2/2.
+- No research software modifications.
+- No intelligence replay.
+- No trading logic modifications.
+- No orders.
+
+The storage cleanup cycle is closed. No additional
+deletions are planned.
+
+### Research continuation
+
+The next objective is preparation of a separately qualified
+trusted operational entry for the frozen sequential
+independent evaluation.
+
+The required cohort order remains:
+
+1. AM3_AP.
+2. DUU.
+3. CL5.
+
+All existing protected dates, frozen software, policy,
+protocol and economic acceptance criteria remain unchanged.
+
+No actual acquisition is authorized by the preservation
+or simulation qualification results.
+
+Actual operational authorization remains sealed.
+
+Synthetic operational qualification does not establish
+economic profitability.
