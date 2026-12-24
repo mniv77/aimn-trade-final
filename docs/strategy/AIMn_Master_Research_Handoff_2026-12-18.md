@@ -948,3 +948,420 @@ The overall research objective remains
 practical, autonomous economic profitability,
 not endless infrastructure development.
 
+---
+
+# E005E.5.1E.10.7 - Complete Sequential Independent Evaluation
+
+Preservation milestone: 2026-12-24 UTC.
+
+## 1. Research objective remains unchanged
+
+AIMn must learn to recognize genuine market transitions,
+identify legitimate entry opportunities, preserve profitable
+trends, distinguish Noise V from genuine reversals, protect
+profit, and minimize losses when structural recognition fails.
+
+The practical objective remains autonomous profitability.
+
+Operational software qualification is not proof of
+profitability. No protected economic acceptance criterion
+has been declared successful.
+
+V13.17 research logic, the frozen evaluation protocol,
+the permanent engine modules and the historical learning
+foundation remain unchanged.
+
+## 2. Historical intelligence foundation
+
+The accepted historical intelligence contains:
+
+- 121 historical sessions.
+- 17,472 historical candles.
+- 35,186 journal events.
+- 21,537 educational targets.
+- 9,150 position observations.
+- 89 matched execution opportunities.
+- 178 historical execution records.
+
+Historical database SHA256:
+
+e2c43c1c2dcbdec9503e2f38ad53de6d4dcd1ea00817984caac02a21b964ce15
+
+Historical checkpoint anchor SHA256:
+
+3f246b4ca790e85aea985712d54e696de153f251d1dd4e1ad2fb37db0b09c4a2
+
+Historical execution records must be excluded from the
+protected independent economic examination.
+
+Historical learning must not be restarted or duplicated
+during normal sequential continuation.
+
+## 3. Frozen chronological cohorts
+
+| Cohort | First session | Last session | Sessions | Journal sequence |
+|---|---|---|---:|---:|
+| Historical foundation | Historical | Pre-cutoff | 121 | 35186 |
+| AM3_AP | 2026-11-30 | 2026-12-29 | 20 | 41466 |
+| DUU | 2027-01-04 | 2027-02-01 | 20 | 47746 |
+| CL5 | 2027-02-02 | 2027-03-02 | 20 | 54026 |
+
+The frozen portfolios use NVDA and AAPL with raw
+Alpaca IEX five-minute historical candles.
+
+Each protected cohort requires:
+
+- 20 complete sessions.
+- 40 symbol-sessions.
+- 3,120 validated candles.
+- 6,280 additional journal events.
+
+All three cohorts together require 9,360 candles and
+18,840 additional journal events.
+
+No cohort may be skipped, repeated or evaluated prematurely.
+
+## 4. Four-phase operational architecture
+
+The sequential launcher implements four separately governed
+research phases:
+
+ACQUIRE:
+- Verify historical and sequential predecessor ancestry.
+- Verify real calendar eligibility.
+- Acquire only the applicable completed cohort.
+- Validate raw responses and normalized evidence.
+- Publish private acquisition evidence atomically.
+- Return the acquisition commit fingerprint.
+- Require independent preservation of the fingerprint.
+
+RECEIPT:
+- Require the independently preserved acquisition fingerprint.
+- Verify the persisted acquisition evidence.
+- Reconstruct and publish the correctly bound receipt.
+- Support interrupted receipt recovery.
+- Permit reuse of an already verified receipt without overwrite.
+- Return the independent receipt fingerprint.
+
+EVALUATE:
+- Require independently preserved acquisition and receipt fingerprints.
+- Recover the exact verified predecessor intelligence.
+- Authorize only the applicable completed cohort dates.
+- Process chronological events through the frozen engine.
+- Verify exact historical prefix preservation.
+- Verify journal-to-evidence binding.
+- Publish a private verified checkpoint.
+- Restore all scoped authorization restrictions.
+- Return the checkpoint fingerprint for independent preservation.
+
+REPORT:
+- Require complete verified ancestry for AM3_AP, DUU and CL5.
+- Require the frozen final calendar completion boundary.
+- Recover the final verified intelligence.
+- Invoke the frozen economic reporter.
+- Exclude all 178 historical executions.
+- Validate the final report schema.
+- Publish the final report privately and atomically.
+- Return metadata only through the operational launcher.
+
+Intermediate economic reporting is prohibited.
+
+Raw acquisition evidence, receipts, checkpoints and reports
+must not be substituted, silently regenerated or overwritten.
+
+Local fingerprints alone do not constitute an independent
+anchor or provider authenticity attestation.
+
+## 5. Complete synthetic qualification
+
+E.10.7H.8C.3 qualified all four launcher phases:
+
+- 11/11 routing calls.
+- 21/21 safety rejections.
+- All nine scoped authorization flags restored.
+
+E.10.7H.8D.2.1 qualified integrated acquisition and receipt
+handlers using synthetic responses:
+
+- 40/40 response pages.
+- 3,120/3,120 candles.
+- Exact normalized fixture parity.
+- Independent acquisition and receipt handoff.
+- Receipt reuse without repeated provider contact.
+
+E.10.7H.8D.3.1 independently verified the AM3_AP checkpoint
+already produced by the integrated evaluation.
+
+The earlier verification interruption was caused by
+inconsistent simulated and function-local datetime clocks.
+The published checkpoint was retained and verified without
+repeating intelligence replay.
+
+Exact AM3_AP journal parity: 41,466/41,466.
+
+E.10.7H.8D.4 qualified integrated DUU continuation.
+
+Exact DUU journal parity: 47,746/47,746.
+
+E.10.7H.8D.5 qualified integrated CL5 continuation.
+
+Exact final journal parity: 54,026/54,026.
+
+Final synthetic journal head:
+
+ee5503ce7bfa75edf82e3630709d0f744ad4e213e6a1d27548005b9b02da1810
+
+E.10.7H.8D.6.1 qualified complete final reporting:
+
+- Frozen economic reporter invocation.
+- Complete final report schema.
+- Historical execution exclusion: 178/178.
+- Private synthetic report publication.
+- Independent report fingerprint verification.
+- Metadata-only launcher return.
+- No intermediate economic report.
+- No economic figures disclosed.
+
+These are synthetic qualification results only.
+
+The integrated qualification used a distinct simulation
+runtime identity, artificial clocks and synthetic responses.
+Final report publication used a simulation-only adapter.
+
+Actual provider acquisition and actual economic qualification
+have not been established by these tests.
+
+All 60 protected date restrictions were restored following
+the integrated qualification.
+
+## 6. Permanent software preservation
+
+All 18 permanent module fingerprints remain unchanged.
+
+Four frozen research runtime variants were independently
+distinguished from their original permanent source modules:
+
+- aimn_ai_vision_autonomous_executor.py
+- aimn_ai_vision_autonomous_learning.py
+- aimn_ai_vision_incremental.py
+- aimn_ai_vision_incremental_entry.py
+
+The variants remain byte-identical to the previously accepted
+runtime and sealed preflight versions.
+
+They must not replace the permanent source modules.
+
+## 7. Clean sequential release
+
+Accepted release directory:
+
+~/aimn-research-candidates/E107I1D-i4f29lhp
+
+Release inventory:
+
+- 72 runtime files.
+- 47 sealed preflight files.
+- One qualification record.
+- One clean release manifest.
+- Total: 121 verified files.
+
+Release manifest SHA256:
+
+9e4cdc68bd06aeb4e1357176c5b135fc698dad1b0a39a7dec35f0ff96b69ebf4
+
+Runtime manifest SHA256:
+
+947b8e325f2e14c685507e4a4b90e714489dcb82e02528163b700d2fb5e836e3
+
+Frozen policy SHA256:
+
+118e54fed03ac5edd682776f73b9a5d64fb2ed04a08c7ad01a946b9053bf50f5
+
+Frozen protocol SHA256:
+
+c88368721cddcb87f503c8cd663d97a16b78b7c806779c13756f0121b7575581
+
+The runtime manifest identity must remain frozen throughout
+the actual three-cohort examination. Independent receipts
+and checkpoint ancestry are bound to that identity.
+
+## 8. Trusted sequential entry
+
+Trusted candidate:
+
+~/aimn-research-candidates/E107I2B-c3j_7fjo
+
+Trusted entry SHA256:
+
+ae1e974636bf9a172656ed076a1e0239397371dc92ce2969193eed236aeb9813
+
+Verified launcher entry SHA256:
+
+c785f9e20fd0d715756305e1135a615a68922a9f7bf7bac9972ec94e564cd3da
+
+Trust qualification SHA256:
+
+0a7737c5fafb83d41c6e14cb9352acecae80d45b3fa4041ce7456568637210e9
+
+Trusted entry qualification includes:
+
+- Complete pre-import release verification.
+- Private verified software snapshot.
+- Isolated runtime imports.
+- Sealed preflight verification.
+- Post-import release integrity.
+- 13/13 security rejection tests.
+- Rejection of all four actual operational phases.
+
+The current entry supports verification only.
+
+Actual operational entry remains disabled.
+
+The Python-level network restrictions do not constitute
+operating-system isolation. The tested private permission
+model does not protect against a hostile same-UID process.
+
+## 9. Recovery preservation
+
+Recovery archive:
+
+AIMn_E005E_51E107I3_1_recovery_20261224T041816Z.tar.gz
+
+Archive SHA256:
+
+24028819289e7fac8e557ecb3875e6ce5d653b566863b23d1f7b839f520133fa
+
+Archive size: 229980 bytes.
+
+Recovery manifest SHA256:
+
+cea011ed07f8cae273464092967752f07f75fed0408e6b4920680d5d4f8c78e7
+
+Independent restoration:
+
+- Archive files: 126/126.
+- Sequential release files: 121/121.
+- Trusted components and records: 4/4.
+- Restored trusted verification entry: PASS.
+
+The archive contains software and metadata only.
+
+No databases, protected market data, credentials or
+simulation economic outputs are included.
+
+Previous historical intelligence recovery archives remain
+essential and must be preserved.
+
+Independent off-server archive verification remains pending.
+
+## 10. GitHub publication
+
+Repository:
+
+https://github.com/mniv77/aimn-trade-final
+
+Branch:
+
+kiss-transition-detector-v5-6-6-final
+
+Publication path:
+
+research/independent_evaluation/E005E_51E107
+
+Published release commit:
+
+65817193de0f3b6a3bbdd107eae9ed4b74bf5160
+
+Previous commit:
+
+82909e5a6afc561a504b01fa00be34c07e888446
+
+E.10.7I.4B.2 independently confirmed:
+
+- Exact expected commit ancestry.
+- All 126 published additions.
+- All 126 committed SHA256 fingerprints.
+- Previous published release: 105/105 unchanged.
+- Permanent modules: 18/18 unchanged.
+- Actual remote HEAD parity.
+- Clean preservation workspace.
+
+The existing repository visibility was not changed.
+
+## 11. Frozen economic acceptance
+
+The original independent economic acceptance criteria remain:
+
+- At least 30 pooled primary protected trades.
+- Strictly positive primary protected net result.
+- Profit factor at least 1.30.
+- Maximum cumulative realized drawdown of 5 percentage points.
+- Positive paired P1 minus X0 net improvement.
+- Positive net result under additional 0.05 percentage-point cost.
+- Positive net result under additional 0.10 percentage-point cost.
+
+The independent examination must also satisfy the separately
+frozen operational acceptance requirements.
+
+The primary portfolio remains NVDA SHORT, 30-minute terminal
+horizon, protected P1 compared with original X0.
+
+No actual protected economic result has been examined
+or used to change the software.
+
+## 12. Mandatory next operational requirements
+
+Do not repeat completed synthetic intelligence replays
+without a specific identified regression requirement.
+
+Before any actual acquisition:
+
+1. Complete independent off-server recovery verification.
+2. Establish and qualify explicitly authorized trusted
+   operational entry without changing the frozen runtime.
+3. Preserve independent release and runtime trust anchors.
+4. Verify the genuine system clock against the frozen
+   chronological calendar.
+5. Obtain explicit operator authorization for the applicable
+   completed research operation.
+6. Use only the restricted read-only historical transport.
+7. Independently preserve acquisition, receipt and checkpoint
+   fingerprints at their respective phase boundaries.
+
+The AM3_AP completion boundary is 2026-12-30 05:00 UTC,
+corresponding to midnight US Eastern time following its
+last scheduled session.
+
+No incomplete protected cohort may be acquired.
+
+DUU and CL5 must remain sealed until their respective
+frozen completion boundaries.
+
+Final economic reporting remains prohibited until all
+three actual cohorts and their independent checkpoint
+ancestry have been verified.
+
+Do not enable broker order endpoints.
+
+Do not modify permanent production software.
+
+Do not optimize the frozen engine using protected evidence.
+
+## 13. Current authoritative status
+
+Sequential research software preserved: YES.
+Synthetic sequential qualification: PASSED.
+Trusted verification-only entry: PASSED.
+Independent software restoration: PASSED.
+GitHub publication: VERIFIED.
+Historical intelligence: PRESERVED.
+Actual operational entry authorized: NO.
+Actual acquisition authorized: NO.
+Actual evaluation authorized: NO.
+Actual reporting authorized: NO.
+Protected economic qualification: NOT ESTABLISHED.
+Production modifications: NONE.
+Trading logic changes: NONE.
+Orders: NONE.
+
+End of E005E.5.1E.10.7 sequential preservation record.
