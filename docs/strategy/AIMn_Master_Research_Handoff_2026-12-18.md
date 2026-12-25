@@ -1489,3 +1489,159 @@ Actual operational authorization remains sealed.
 
 Synthetic operational qualification does not establish
 economic profitability.
+
+
+---
+
+## E005E.5.1E.10.9 - Independent Authorization Preparation
+
+### Preservation milestone: 2026-12-25 UTC
+
+The frozen sequential research release remains unchanged.
+Authorization infrastructure for the first AM3_AP read-only
+acquisition has been implemented and qualified using artificial
+records, artificial credentials and isolated routing adapters.
+
+No actual authorization, provider acquisition, economic evaluation,
+intelligence replay or trading order was performed.
+
+### Accepted authorization architecture
+
+1. Independent authorization contract and single-use ledger.
+2. Verified operational genesis and initial operator references.
+3. Calendar-restricted independent approval inspection.
+4. Durable authorization reservation.
+5. Single-use dispatch claim.
+6. Verified private release snapshot.
+7. Durable child admission before credential input.
+8. Isolated trusted child with temporary credential handling.
+9. Trusted parent and fingerprint-bound dispatch packet.
+
+Actual authorization flags remain sealed.
+
+### Important qualification correction
+
+E.10.9D.8.1 was invalid because its generated test source
+was incomplete and did not execute the qualification cases.
+
+The original incomplete test and its reported result were
+preserved for historical accuracy but are superseded by
+E.10.9D.8.1A.
+
+Accepted corrected qualification:
+
+- Workspace: E109D8A1-SIMULATION-7qt0cvhn
+- Corrected test SHA256:
+  2f23dda41314ec63493d8a3311c7320fd00c13931525eefdd3a1f34ad7e414cf
+- Result SHA256:
+  4c336d7eff2fcf9e840ff181eebb66ccd215f0f49cf58669ea999edbe1c3b960
+- Safety rejections: 4/4
+- Independently verified parent artifacts: 2/2
+- Interrupted dispatch protection: PASS
+
+Trusted child qualification E.10.9D.7.1 completed six
+safety rejection tests and verified three artificial
+private snapshots. The independent artifact audit passed.
+
+These qualifications used artificial adapters. They are not
+evidence of actual provider acquisition or actual economic
+performance.
+
+### Sealed actual entry components
+
+Trusted parent candidate:
+
+- E109D8-5847mf6w/aimn_actual_trusted_parent_candidate.py
+- SHA256:
+  9f8b4be7b9ed891de533bf60a04747e6cf1662d89cfd91ea4f7a585ba0026925
+
+Trusted child candidate:
+
+- E109D7-993m96_n/aimn_actual_trusted_child_candidate.py
+- SHA256:
+  a2d73f3c15c6d5eb53754db0449fabc6a42c6e86f77c9d3830e98a65dd06825d
+
+Actual dispatch claim candidate:
+
+- E109D5-y9zwwj2v/aimn_first_dispatch_claim_candidate.py
+- SHA256:
+  5cf611f1724d56012cbe9d151be9b2534a785bf6ee927ffec78ebd3116488650
+
+Operational genesis SHA256:
+
+cd659648a60117e980cfe386f79b563ae77a5113985e1d6812934b9b2fd12c13
+
+Independent AM3_AP acquisition request SHA256:
+
+4d92286a753d81300187bed1fddd456d52f3009a9b4ad27ec3099a14abc0b528
+
+Initial authorization ledger anchor SHA256:
+
+cf3421d8fec2fea2a6954166632d2fbfa416e7b67dc7d172ea229248ee2c7daf
+
+Operator reference verification SHA256:
+
+94d1cbdb5f5fb01086fdbfa1665ab00fa6744fabe79e917a59f3483a47ddec04
+
+### Recovery and off-server preservation
+
+Recovery archive:
+
+AIMn_E005E_51E109D9_1_recovery_20261225T054302Z.tar.gz
+
+Archive SHA256:
+
+ed2dabde2825d1f87e2eafc915003b3ffd3d667322472c483d780dfb3ebc1715
+
+Archive size: 262989 bytes.
+
+Recovery manifest SHA256:
+
+95e3bae534778d684f4b42f4fb9298060fd1f468b94ca1f964942778e853b369
+
+Independent restoration: 170/170 files verified.
+
+- Frozen release: 121 files.
+- Authorization and qualification records: 48 files.
+- Recovery manifest: 1 file.
+
+Previous recovery archive preserved unchanged.
+
+Windows download and permanent recovery copy were verified
+using Windows CertUtil SHA256. Both fingerprints reported by
+the operator exactly matched the original server archive.
+
+Permanent off-server location:
+
+C:\Users\mniv7\AIMn-Recovery
+
+The archive includes no databases, credentials, actual
+operational outputs or artificial acquisition outputs.
+
+### Continuation instructions
+
+The actual operational genesis remains unchanged.
+All four actual operational directories remain empty.
+
+Earliest permitted AM3_AP acquisition:
+
+2026-12-30T05:00:00+00:00
+
+California time: December 29, 2026, at 9:00 PM PST.
+
+A separately reviewed activation procedure and explicit
+independent operator approval are still required.
+Do not manually bypass or change sealed authorization flags.
+
+The current trusted parent preparation is limited to the
+first AM3_AP read-only acquisition. Subsequent receipt,
+evaluation, continuation and final reporting require their
+appropriate independent authorization and verification.
+
+Restoration on a different server requires renewed operational
+identity and genesis verification.
+
+No intermediate economic reporting is permitted.
+No changes to frozen research criteria are authorized.
+No changes to production trading logic are authorized.
+No trading orders are authorized.
